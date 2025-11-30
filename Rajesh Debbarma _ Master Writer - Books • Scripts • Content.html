@@ -1,0 +1,2130 @@
+<!DOCTYPE html>
+<!-- saved from url=(0066)file:///C:/Users/Rajesh/Downloads/portfolio_specialized%20(1).html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rajesh Debbarma - Master Writer. 20+ Books, 200+ Content Pieces. Specializing in Books, Scripts &amp; Social Media Content.">
+    <title>Rajesh Debbarma | Master Writer - Books • Scripts • Content</title>
+    
+    <script crossorigin="" src="./Rajesh Debbarma _ Master Writer - Books • Scripts • Content_files/react.production.min.js.download"></script>
+    <script crossorigin="" src="./Rajesh Debbarma _ Master Writer - Books • Scripts • Content_files/react-dom.production.min.js.download"></script>
+    <script src="./Rajesh Debbarma _ Master Writer - Books • Scripts • Content_files/babel.min.js.download"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./Rajesh Debbarma _ Master Writer - Books • Scripts • Content_files/css2" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-900: #0a0a0a;
+            --primary-800: #1a1a1a;
+            --primary-700: #2d2d2d;
+            --accent-gold: #c9a961;
+            --accent-gold-dark: #a88b4a;
+            --accent-copper: #b87333;
+            --text-primary: #0a0a0a;
+            --text-secondary: #4a5568;
+            --text-muted: #718096;
+            --bg-white: #ffffff;
+            --bg-cream: #fdfbf7;
+            --bg-beige: #f5f1ea;
+            --border-light: #e8e4dd;
+            --border-medium: #d4cfc5;
+            
+            --shadow-subtle: 0 1px 3px rgba(0, 0, 0, 0.04);
+            --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.06);
+            --shadow-medium: 0 8px 24px rgba(0, 0, 0, 0.08);
+            --shadow-large: 0 16px 48px rgba(0, 0, 0, 0.12);
+            --shadow-xlarge: 0 24px 64px rgba(0, 0, 0, 0.16);
+            
+            --gradient-gold: linear-gradient(135deg, #c9a961 0%, #a88b4a 100%);
+            --gradient-dark: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%);
+            --gradient-subtle: linear-gradient(180deg, #fdfbf7 0%, #ffffff 100%);
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-white);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        ::selection {
+            background: var(--accent-gold);
+            color: white;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg-cream);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--accent-gold);
+            border-radius: 4px;
+        }
+
+        /* ==================== TYPOGRAPHY ==================== */
+        .serif-display {
+            font-family: 'DM Serif Display', serif;
+        }
+
+        .serif-elegant {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* ==================== CONTAINER ==================== */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 4rem;
+        }
+
+        /* ==================== NAVIGATION ==================== */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(253, 251, 247, 0.95);
+            backdrop-filter: blur(20px) saturate(180%);
+            z-index: 1000;
+            border-bottom: 1px solid var(--border-light);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        nav.scrolled {
+            background: rgba(255, 255, 255, 0.98);
+            box-shadow: var(--shadow-soft);
+        }
+
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.75rem 4rem;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .nav-logo {
+            width: 48px;
+            height: 48px;
+            background: var(--gradient-gold);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: white;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .nav-logo:hover {
+            transform: rotate(-5deg) scale(1.05);
+        }
+
+        .nav-name {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            letter-spacing: -0.02em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 3rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--text-primary);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            letter-spacing: -0.01em;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-gold);
+            transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-gold);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            background: var(--primary-900) !important;
+            color: white !important;
+            padding: 0.875rem 2rem !important;
+            border-radius: 6px;
+            font-weight: 700;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .nav-cta::after {
+            display: none;
+        }
+
+        .nav-cta:hover {
+            background: var(--accent-gold) !important;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px rgba(201, 169, 97, 0.25);
+        }
+
+        /* ==================== HERO SECTION ==================== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: 120px;
+            padding-bottom: 80px;
+            background: var(--gradient-subtle);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(201, 169, 97, 0.08) 0%, transparent 70%);
+            top: -200px;
+            right: -100px;
+            border-radius: 50%;
+            animation: float 20s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            33% { transform: translate(30px, -30px) rotate(120deg); }
+            66% { transform: translate(-20px, 20px) rotate(240deg); }
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content {
+            animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: white;
+            padding: 0.625rem 1.25rem;
+            border-radius: 100px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent-gold);
+            margin-bottom: 2rem;
+            border: 1.5px solid var(--border-medium);
+            animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.1s both;
+        }
+
+        .hero-eyebrow::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: var(--accent-gold);
+            border-radius: 50%;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .hero h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(3.5rem, 7vw, 6.5rem);
+            font-weight: 400;
+            line-height: 1.05;
+            margin-bottom: 2rem;
+            color: var(--text-primary);
+            letter-spacing: -0.03em;
+            animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.2s both;
+        }
+
+        .hero h1 .accent {
+            color: var(--accent-gold);
+            font-style: italic;
+        }
+
+        .hero-subtitle {
+            font-size: 1.375rem;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+            letter-spacing: -0.01em;
+            line-height: 1.6;
+            animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.3s both;
+        }
+
+        .hero-description {
+            font-size: 1.125rem;
+            line-height: 1.75;
+            color: var(--text-muted);
+            max-width: 580px;
+            margin-bottom: 3rem;
+            animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.4s both;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2.5rem;
+            margin-bottom: 3rem;
+            animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.5s both;
+        }
+
+        .stat-item {
+            position: relative;
+        }
+
+        .stat-item::after {
+            content: '';
+            position: absolute;
+            right: -1.25rem;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 1px;
+            height: 40px;
+            background: var(--border-medium);
+        }
+
+        .stat-item:last-child::after {
+            display: none;
+        }
+
+        .stat-number {
+            font-family: 'DM Serif Display', serif;
+            font-size: 3.25rem;
+            font-weight: 400;
+            color: var(--accent-gold);
+            line-height: 1;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        .stat-label {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1.25rem;
+            align-items: center;
+            animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.6s both;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            padding: 1.125rem 2.5rem;
+            font-size: 0.975rem;
+            font-weight: 700;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+            border: none;
+            font-family: 'Inter', sans-serif;
+            letter-spacing: -0.01em;
+        }
+
+        .btn-primary {
+            background: var(--primary-900);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-gold);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 24px rgba(201, 169, 97, 0.25);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--text-primary);
+            border: 1.5px solid var(--border-medium);
+        }
+
+        .btn-secondary:hover {
+            background: var(--bg-cream);
+            border-color: var(--accent-gold);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-soft);
+        }
+
+        /* Hero Visual */
+        .hero-visual {
+            position: relative;
+            animation: fadeIn 1s cubic-bezier(0.4, 0, 0.2, 1) 0.5s both;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .hero-card {
+            background: white;
+            padding: 3.5rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow-large);
+            border: 1px solid var(--border-light);
+            position: relative;
+        }
+
+        .hero-card::before {
+            content: '';
+            position: absolute;
+            inset: -1px;
+            background: var(--gradient-gold);
+            border-radius: 16px;
+            z-index: -1;
+            opacity: 0.15;
+        }
+
+        .card-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--gradient-gold);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-medium);
+        }
+
+        .card-quote {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.625rem;
+            font-style: italic;
+            line-height: 1.5;
+            color: var(--text-primary);
+            margin-bottom: 2rem;
+        }
+
+        .card-author {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .floating-element {
+            position: absolute;
+            background: white;
+            padding: 1.25rem 1.75rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-large);
+            border: 1px solid var(--border-light);
+            font-size: 0.875rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            z-index: 10;
+        }
+
+        .floating-top {
+            top: -15px;
+            right: -15px;
+            animation: floatSlow 4s ease-in-out infinite;
+        }
+
+        .floating-bottom {
+            bottom: -15px;
+            left: -15px;
+            animation: floatSlow 4s ease-in-out infinite 2s;
+        }
+
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+
+        .floating-icon {
+            display: inline-block;
+            margin-right: 0.5rem;
+        }
+
+        /* ==================== SECTIONS ==================== */
+        section {
+            padding: 7rem 0;
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 5rem;
+        }
+
+        .section-eyebrow {
+            display: inline-block;
+            background: var(--bg-beige);
+            color: var(--accent-gold);
+            padding: 0.5rem 1.25rem;
+            border-radius: 100px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--border-medium);
+        }
+
+        .section-title {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(2.75rem, 5vw, 4.5rem);
+            font-weight: 400;
+            color: var(--text-primary);
+            margin-bottom: 1.5rem;
+            line-height: 1.15;
+            letter-spacing: -0.02em;
+        }
+
+        .section-description {
+            font-size: 1.25rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        /* Alternating Backgrounds */
+        section:nth-child(even) {
+            background: var(--bg-cream);
+        }
+
+        /* ==================== EXPERTISE SECTION ==================== */
+        .expertise-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2.5rem;
+        }
+
+        .expertise-card {
+            background: white;
+            padding: 3rem 2.5rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-light);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .expertise-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gradient-gold);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .expertise-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .expertise-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-xlarge);
+            border-color: var(--accent-gold);
+        }
+
+        .expertise-icon-wrapper {
+            width: 72px;
+            height: 72px;
+            background: var(--bg-beige);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.25rem;
+            margin-bottom: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .expertise-card:hover .expertise-icon-wrapper {
+            background: var(--gradient-gold);
+            transform: rotate(-5deg) scale(1.05);
+        }
+
+        .expertise-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+            letter-spacing: -0.01em;
+        }
+
+        .expertise-desc {
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 2rem;
+            font-size: 1.05rem;
+        }
+
+        .expertise-metric {
+            display: flex;
+            align-items: baseline;
+            gap: 0.75rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border-light);
+        }
+
+        .metric-number {
+            font-family: 'DM Serif Display', serif;
+            font-size: 2.75rem;
+            font-weight: 400;
+            color: var(--accent-gold);
+            line-height: 1;
+        }
+
+        .metric-label {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* ==================== PORTFOLIO SECTION ==================== */
+        .portfolio-filters {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 4rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            background: white;
+            color: var(--text-primary);
+            padding: 0.875rem 2rem;
+            border: 1.5px solid var(--border-medium);
+            border-radius: 100px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            letter-spacing: -0.01em;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--accent-gold);
+            color: var(--accent-gold);
+            transform: translateY(-2px);
+        }
+
+        .filter-btn.active {
+            background: var(--primary-900);
+            color: white;
+            border-color: var(--primary-900);
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 3rem;
+        }
+
+        .portfolio-item {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--border-light);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .portfolio-item:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-xlarge);
+            border-color: var(--accent-gold);
+        }
+
+        .portfolio-image {
+            width: 100%;
+            height: 320px;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .portfolio-image::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 30% 30%, rgba(201, 169, 97, 0.2) 0%, transparent 60%);
+        }
+
+        .portfolio-icon {
+            font-size: 5rem;
+            position: relative;
+            z-index: 1;
+            filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.3));
+        }
+
+        .portfolio-content {
+            padding: 2.5rem;
+        }
+
+        .portfolio-category {
+            display: inline-block;
+            background: var(--bg-beige);
+            color: var(--accent-gold);
+            padding: 0.375rem 0.875rem;
+            border-radius: 100px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 1.25rem;
+        }
+
+        .portfolio-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.625rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+            line-height: 1.3;
+            letter-spacing: -0.01em;
+        }
+
+        .portfolio-desc {
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 2rem;
+            font-size: 1.05rem;
+        }
+
+        .portfolio-meta {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border-light);
+        }
+
+        .meta-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.375rem;
+        }
+
+        .meta-value {
+            font-weight: 800;
+            color: var(--accent-gold);
+            font-size: 1.125rem;
+            letter-spacing: -0.01em;
+        }
+
+        .meta-label {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-weight: 600;
+        }
+
+        /* ==================== PROCESS SECTION ==================== */
+        .process-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .process-item {
+            display: grid;
+            grid-template-columns: 120px 1fr;
+            gap: 3.5rem;
+            margin-bottom: 4.5rem;
+            position: relative;
+        }
+
+        .process-item::after {
+            content: '';
+            position: absolute;
+            left: 60px;
+            top: 120px;
+            bottom: -60px;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--border-medium) 0%, transparent 100%);
+        }
+
+        .process-item:last-child::after {
+            display: none;
+        }
+
+        .process-number-wrapper {
+            position: relative;
+        }
+
+        .process-number {
+            width: 120px;
+            height: 120px;
+            background: var(--gradient-gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'DM Serif Display', serif;
+            font-size: 3rem;
+            font-weight: 400;
+            color: white;
+            box-shadow: var(--shadow-large);
+            position: relative;
+            z-index: 1;
+        }
+
+        .process-content {
+            background: white;
+            padding: 3rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-light);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .process-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.875rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 1.25rem;
+            letter-spacing: -0.01em;
+        }
+
+        .process-description {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            font-size: 1.075rem;
+        }
+
+        /* ==================== TESTIMONIALS ==================== */
+        .testimonials-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .testimonial-item {
+            background: white;
+            padding: 3.5rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-light);
+            box-shadow: var(--shadow-soft);
+            margin-bottom: 2.5rem;
+            position: relative;
+        }
+
+        .testimonial-item::before {
+            content: '"';
+            position: absolute;
+            top: 2rem;
+            left: 2.5rem;
+            font-family: 'DM Serif Display', serif;
+            font-size: 10rem;
+            color: var(--accent-gold);
+            opacity: 0.08;
+            line-height: 1;
+        }
+
+        .testimonial-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-style: italic;
+            line-height: 1.7;
+            color: var(--text-primary);
+            margin-bottom: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .testimonial-author {
+            font-weight: 800;
+            color: var(--accent-gold);
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+
+        /* ==================== CONTACT SECTION ==================== */
+        #contact {
+            background: var(--primary-900);
+            color: white;
+        }
+
+        #contact .section-eyebrow {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--accent-gold);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        #contact .section-title {
+            color: white;
+        }
+
+        #contact .section-description {
+            color: rgba(255, 255, 255, 0.75);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2.5rem;
+            margin-bottom: 4rem;
+        }
+
+        .contact-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 3rem 2.5rem;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .contact-item:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: var(--accent-gold);
+            transform: translateY(-5px);
+        }
+
+        .contact-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            display: block;
+        }
+
+        .contact-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: rgba(255, 255, 255, 0.5);
+            margin-bottom: 0.75rem;
+            font-weight: 700;
+        }
+
+        .contact-value {
+            font-size: 1.125rem;
+            font-weight: 700;
+            color: white;
+        }
+
+        .contact-value a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-value a:hover {
+            color: var(--accent-gold);
+        }
+
+        .contact-cta-center {
+            text-align: center;
+        }
+
+        .btn-light {
+            background: white;
+            color: var(--primary-900);
+        }
+
+        .btn-light:hover {
+            background: var(--accent-gold);
+            color: white;
+        }
+
+        /* ==================== FOOTER ==================== */
+        footer {
+            background: var(--primary-800);
+            color: white;
+            padding: 4rem 0 2rem;
+            text-align: center;
+        }
+
+        .footer-brand {
+            font-family: 'DM Serif Display', serif;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--accent-gold);
+        }
+
+        .footer-tagline {
+            color: rgba(255, 255, 255, 0.6);
+            font-style: italic;
+            margin-bottom: 2rem;
+            font-size: 1.05rem;
+        }
+
+        .footer-divider {
+            width: 100%;
+            height: 1px;
+            background: rgba(255, 255, 255, 0.1);
+            margin: 2.5rem 0;
+        }
+
+        .footer-copyright {
+            color: rgba(255, 255, 255, 0.4);
+            font-size: 0.9rem;
+        }
+
+        /* ==================== ANIMATIONS ==================== */
+        .fade-in-view {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.7s cubic-bezier(0.4, 0, 0.2, 1), 
+                        transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .fade-in-view.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ==================== RESPONSIVE ==================== */
+        @media (max-width: 1200px) {
+            .hero-grid {
+                gap: 5rem;
+            }
+        }
+
+        @media (max-width: 1024px) {
+            .container {
+                padding: 0 2.5rem;
+            }
+
+            nav .container {
+                padding: 1.5rem 2.5rem;
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 4rem;
+            }
+
+            .expertise-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .floating-element {
+                position: static;
+                margin-top: 1.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1.5rem;
+            }
+
+            nav .container {
+                padding: 1.25rem 1.5rem;
+            }
+
+            .nav-links {
+                gap: 1.5rem;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            section {
+                padding: 4.5rem 0;
+            }
+
+            .hero h1 {
+                font-size: 2.75rem;
+            }
+
+            .hero-stats {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .stat-item::after {
+                display: none;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .process-item {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .process-item::after {
+                display: none;
+            }
+
+            .process-number {
+                width: 100px;
+                height: 100px;
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+<script>"use strict";
+
+function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
+function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
+var _React = React,
+  useState = _React.useState,
+  useEffect = _React.useEffect;
+var Portfolio = function Portfolio() {
+  var _useState = useState(false),
+    _useState2 = _slicedToArray(_useState, 2),
+    scrolled = _useState2[0],
+    setScrolled = _useState2[1];
+  var _useState3 = useState('all'),
+    _useState4 = _slicedToArray(_useState3, 2),
+    activeFilter = _useState4[0],
+    setActiveFilter = _useState4[1];
+  useEffect(function () {
+    var handleScroll = function handleScroll() {
+      setScrolled(window.scrollY > 50);
+      var elements = document.querySelectorAll('.fade-in-view');
+      elements.forEach(function (el) {
+        var rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          el.classList.add('visible');
+        }
+      });
+    };
+    window.addEventListener('scroll', handleScroll);
+    handleScroll();
+    return function () {
+      return window.removeEventListener('scroll', handleScroll);
+    };
+  }, []);
+  var scrollTo = function scrollTo(id) {
+    var _document$getElementB;
+    (_document$getElementB = document.getElementById(id)) === null || _document$getElementB === void 0 || _document$getElementB.scrollIntoView({
+      behavior: 'smooth'
+    });
+  };
+  var portfolioItems = [{
+    category: 'books',
+    icon: '📚',
+    title: 'Business Leadership Guide',
+    description: 'Comprehensive leadership book for executives covering strategic frameworks, team dynamics, and organizational transformation methodologies.',
+    meta: [{
+      value: '75,000',
+      label: 'Words'
+    }, {
+      value: '6 Months',
+      label: 'Timeline'
+    }]
+  }, {
+    category: 'books',
+    icon: '📖',
+    title: 'Personal Growth Manual',
+    description: 'Transformative self-help guide focusing on habit formation, mindset development, and actionable strategies for sustained personal growth.',
+    meta: [{
+      value: '60,000',
+      label: 'Words'
+    }, {
+      value: '4 Months',
+      label: 'Timeline'
+    }]
+  }, {
+    category: 'scripts',
+    icon: '🎬',
+    title: 'Educational YouTube Series',
+    description: 'Complete series of 15 structured educational scripts for business channel, covering entrepreneurship fundamentals and growth strategies.',
+    meta: [{
+      value: '15 Scripts',
+      label: 'Delivered'
+    }, {
+      value: '10-12 min',
+      label: 'Each Video'
+    }]
+  }, {
+    category: 'scripts',
+    icon: '📺',
+    title: 'Video Sales Letter',
+    description: 'High-converting VSL script for premium course launch, strategically structured to engage viewers and drive conversions.',
+    meta: [{
+      value: '25 Minutes',
+      label: 'Duration'
+    }, {
+      value: 'High ROI',
+      label: 'Performance'
+    }]
+  }, {
+    category: 'social',
+    icon: '💼',
+    title: 'LinkedIn Strategy System',
+    description: 'Comprehensive 90-day LinkedIn content calendar including daily posts, weekly carousels, and monthly long-form articles for thought leadership.',
+    meta: [{
+      value: '90+ Posts',
+      label: 'Created'
+    }, {
+      value: '12 Articles',
+      label: 'Published'
+    }]
+  }, {
+    category: 'social',
+    icon: '📱',
+    title: 'Multi-Platform Campaign',
+    description: 'Integrated social media campaign for product launch spanning LinkedIn, Instagram, and Twitter with cohesive messaging.',
+    meta: [{
+      value: '60+ Pieces',
+      label: 'Content'
+    }, {
+      value: '3 Platforms',
+      label: 'Coverage'
+    }]
+  }];
+  var filteredItems = activeFilter === 'all' ? portfolioItems : portfolioItems.filter(function (item) {
+    return item.category === activeFilter;
+  });
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("nav", {
+    className: scrolled ? 'scrolled' : ''
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "container"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "nav-brand"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "nav-logo",
+    onClick: function onClick() {
+      return scrollTo('home');
+    }
+  }, "RD"), /*#__PURE__*/React.createElement("div", {
+    className: "nav-name"
+  }, "Rajesh Debbarma")), /*#__PURE__*/React.createElement("ul", {
+    className: "nav-links"
+  }, /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
+    onClick: function onClick() {
+      return scrollTo('home');
+    }
+  }, "Home")), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
+    onClick: function onClick() {
+      return scrollTo('expertise');
+    }
+  }, "Expertise")), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
+    onClick: function onClick() {
+      return scrollTo('work');
+    }
+  }, "Portfolio")), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
+    onClick: function onClick() {
+      return scrollTo('process');
+    }
+  }, "Process")), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
+    onClick: function onClick() {
+      return scrollTo('contact');
+    },
+    className: "nav-cta"
+  }, "Get In Touch"))))), /*#__PURE__*/React.createElement("section", {
+    id: "home",
+    className: "hero"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "container"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "hero-grid"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "hero-content"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "hero-eyebrow"
+  }, "Master Writer & Content Strategist"), /*#__PURE__*/React.createElement("h1", {
+    className: "serif-display"
+  }, "Crafting ", /*#__PURE__*/React.createElement("span", {
+    className: "accent"
+  }, "Stories"), /*#__PURE__*/React.createElement("br", null), "That Matter."), /*#__PURE__*/React.createElement("p", {
+    className: "hero-subtitle"
+  }, "Specializing in Books \u2022 Scripts \u2022 Social Media Content"), /*#__PURE__*/React.createElement("p", {
+    className: "hero-description"
+  }, "With over a decade of experience, I transform ideas into compelling narratives that captivate audiences, build brands, and drive measurable results across multiple platforms."), /*#__PURE__*/React.createElement("div", {
+    className: "hero-stats"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "stat-item"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "stat-number"
+  }, "20+"), /*#__PURE__*/React.createElement("div", {
+    className: "stat-label"
+  }, "Books Written")), /*#__PURE__*/React.createElement("div", {
+    className: "stat-item"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "stat-number"
+  }, "200+"), /*#__PURE__*/React.createElement("div", {
+    className: "stat-label"
+  }, "Content Pieces")), /*#__PURE__*/React.createElement("div", {
+    className: "stat-item"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "stat-number"
+  }, "10+"), /*#__PURE__*/React.createElement("div", {
+    className: "stat-label"
+  }, "Years Experience"))), /*#__PURE__*/React.createElement("div", {
+    className: "hero-actions"
+  }, /*#__PURE__*/React.createElement("a", {
+    onClick: function onClick() {
+      return scrollTo('work');
+    },
+    className: "btn btn-primary"
+  }, "View Portfolio \u2192"), /*#__PURE__*/React.createElement("a", {
+    onClick: function onClick() {
+      return scrollTo('contact');
+    },
+    className: "btn btn-secondary"
+  }, "Start a Project"))), /*#__PURE__*/React.createElement("div", {
+    className: "hero-visual"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "hero-card"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "card-icon"
+  }, "\u270D\uFE0F"), /*#__PURE__*/React.createElement("p", {
+    className: "card-quote serif-elegant"
+  }, "\"Every word matters. Every story deserves to be told with clarity, purpose, and impact.\""), /*#__PURE__*/React.createElement("p", {
+    className: "card-author"
+  }, "\u2014 Rajesh Debbarma")), /*#__PURE__*/React.createElement("div", {
+    className: "floating-element floating-top"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "floating-icon"
+  }, "\uD83D\uDCD6"), "Author: \"The Line Between Us\""), /*#__PURE__*/React.createElement("div", {
+    className: "floating-element floating-bottom"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "floating-icon"
+  }, "\uD83C\uDF0D"), "Based in India \u2022 Working Globally"))))), /*#__PURE__*/React.createElement("section", {
+    id: "expertise"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "container"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "section-header fade-in-view"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "section-eyebrow"
+  }, "What I Do Best"), /*#__PURE__*/React.createElement("h2", {
+    className: "section-title serif-display"
+  }, "Three Core Specializations"), /*#__PURE__*/React.createElement("p", {
+    className: "section-description"
+  }, "I focus on three powerful mediums that help businesses and individuals share their stories, establish authority, and connect with audiences.")), /*#__PURE__*/React.createElement("div", {
+    className: "expertise-grid"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "expertise-card fade-in-view"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "expertise-icon-wrapper"
+  }, "\uD83D\uDCDA"), /*#__PURE__*/React.createElement("h3", {
+    className: "expertise-title serif-elegant"
+  }, "Books"), /*#__PURE__*/React.createElement("p", {
+    className: "expertise-desc"
+  }, "From business leadership guides to personal development narratives, I create published works that establish authority and leave lasting impact."), /*#__PURE__*/React.createElement("div", {
+    className: "expertise-metric"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "metric-number"
+  }, "20+"), /*#__PURE__*/React.createElement("div", {
+    className: "metric-label"
+  }, "Books Written"))), /*#__PURE__*/React.createElement("div", {
+    className: "expertise-card fade-in-view"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "expertise-icon-wrapper"
+  }, "\uD83C\uDFAC"), /*#__PURE__*/React.createElement("h3", {
+    className: "expertise-title serif-elegant"
+  }, "Scripts"), /*#__PURE__*/React.createElement("p", {
+    className: "expertise-desc"
+  }, "Engaging video scripts for YouTube, educational content, VSLs, and courses that captivate audiences and drive action."), /*#__PURE__*/React.createElement("div", {
+    className: "expertise-metric"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "metric-number"
+  }, "50+"), /*#__PURE__*/React.createElement("div", {
+    className: "metric-label"
+  }, "Scripts Delivered"))), /*#__PURE__*/React.createElement("div", {
+    className: "expertise-card fade-in-view"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "expertise-icon-wrapper"
+  }, "\uD83D\uDCF1"), /*#__PURE__*/React.createElement("h3", {
+    className: "expertise-title serif-elegant"
+  }, "Social Media"), /*#__PURE__*/React.createElement("p", {
+    className: "expertise-desc"
+  }, "Strategic LinkedIn content, multi-platform campaigns, and content calendars that build brands and engage communities."), /*#__PURE__*/React.createElement("div", {
+    className: "expertise-metric"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "metric-number"
+  }, "150+"), /*#__PURE__*/React.createElement("div", {
+    className: "metric-label"
+  }, "Content Pieces")))))), /*#__PURE__*/React.createElement("section", {
+    id: "work"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "container"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "section-header fade-in-view"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "section-eyebrow"
+  }, "Featured Work"), /*#__PURE__*/React.createElement("h2", {
+    className: "section-title serif-display"
+  }, "Portfolio Showcase"), /*#__PURE__*/React.createElement("p", {
+    className: "section-description"
+  }, "Real projects. Real results. Explore examples of my work across different formats.")), /*#__PURE__*/React.createElement("div", {
+    className: "portfolio-filters"
+  }, /*#__PURE__*/React.createElement("button", {
+    className: "filter-btn ".concat(activeFilter === 'all' ? 'active' : ''),
+    onClick: function onClick() {
+      return setActiveFilter('all');
+    }
+  }, "All Work"), /*#__PURE__*/React.createElement("button", {
+    className: "filter-btn ".concat(activeFilter === 'books' ? 'active' : ''),
+    onClick: function onClick() {
+      return setActiveFilter('books');
+    }
+  }, "\uD83D\uDCDA Books"), /*#__PURE__*/React.createElement("button", {
+    className: "filter-btn ".concat(activeFilter === 'scripts' ? 'active' : ''),
+    onClick: function onClick() {
+      return setActiveFilter('scripts');
+    }
+  }, "\uD83C\uDFAC Scripts"), /*#__PURE__*/React.createElement("button", {
+    className: "filter-btn ".concat(activeFilter === 'social' ? 'active' : ''),
+    onClick: function onClick() {
+      return setActiveFilter('social');
+    }
+  }, "\uD83D\uDCF1 Social Media")), /*#__PURE__*/React.createElement("div", {
+    className: "portfolio-grid"
+  }, filteredItems.map(function (item, index) {
+    return /*#__PURE__*/React.createElement("div", {
+      key: index,
+      className: "portfolio-item fade-in-view"
+    }, /*#__PURE__*/React.createElement("div", {
+      className: "portfolio-image"
+    }, /*#__PURE__*/React.createElement("span", {
+      className: "portfolio-icon"
+    }, item.icon)), /*#__PURE__*/React.createElement("div", {
+      className: "portfolio-content"
+    }, /*#__PURE__*/React.createElement("span", {
+      className: "portfolio-category"
+    }, item.category), /*#__PURE__*/React.createElement("h3", {
+      className: "portfolio-title"
+    }, item.title), /*#__PURE__*/React.createElement("p", {
+      className: "portfolio-desc"
+    }, item.description), /*#__PURE__*/React.createElement("div", {
+      className: "portfolio-meta"
+    }, item.meta.map(function (meta, i) {
+      return /*#__PURE__*/React.createElement("div", {
+        key: i,
+        className: "meta-item"
+      }, /*#__PURE__*/React.createElement("div", {
+        className: "meta-value"
+      }, meta.value), /*#__PURE__*/React.createElement("div", {
+        className: "meta-label"
+      }, meta.label));
+    }))));
+  })))), /*#__PURE__*/React.createElement("section", {
+    id: "process"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "container"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "section-header fade-in-view"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "section-eyebrow"
+  }, "How I Work"), /*#__PURE__*/React.createElement("h2", {
+    className: "section-title serif-display"
+  }, "My Creative Process"), /*#__PURE__*/React.createElement("p", {
+    className: "section-description"
+  }, "A proven, systematic approach to creating content that delivers exceptional results.")), /*#__PURE__*/React.createElement("div", {
+    className: "process-container"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "process-item fade-in-view"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "process-number-wrapper"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "process-number serif-display"
+  }, "1")), /*#__PURE__*/React.createElement("div", {
+    className: "process-content"
+  }, /*#__PURE__*/React.createElement("h3", {
+    className: "process-title"
+  }, "Discovery & Strategy"), /*#__PURE__*/React.createElement("p", {
+    className: "process-description"
+  }, "Deep dive into your goals, audience, and message. We align on objectives, tone, and deliverables to ensure the content serves your strategic vision and business objectives."))), /*#__PURE__*/React.createElement("div", {
+    className: "process-item fade-in-view"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "process-number-wrapper"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "process-number serif-display"
+  }, "2")), /*#__PURE__*/React.createElement("div", {
+    className: "process-content"
+  }, /*#__PURE__*/React.createElement("h3", {
+    className: "process-title"
+  }, "Research & Planning"), /*#__PURE__*/React.createElement("p", {
+    className: "process-description"
+  }, "Comprehensive research into your industry, competitors, and target audience. Creating detailed outlines, frameworks, and content strategies that establish a solid foundation."))), /*#__PURE__*/React.createElement("div", {
+    className: "process-item fade-in-view"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "process-number-wrapper"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "process-number serif-display"
+  }, "3")), /*#__PURE__*/React.createElement("div", {
+    className: "process-content"
+  }, /*#__PURE__*/React.createElement("h3", {
+    className: "process-title"
+  }, "Creation & Writing"), /*#__PURE__*/React.createElement("p", {
+    className: "process-description"
+  }, "Crafting compelling content with meticulous attention to voice, clarity, and engagement. Regular check-ins and progress updates ensure we stay perfectly aligned throughout the creative process."))), /*#__PURE__*/React.createElement("div", {
+    className: "process-item fade-in-view"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "process-number-wrapper"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "process-number serif-display"
+  }, "4")), /*#__PURE__*/React.createElement("div", {
+    className: "process-content"
+  }, /*#__PURE__*/React.createElement("h3", {
+    className: "process-title"
+  }, "Review & Refinement"), /*#__PURE__*/React.createElement("p", {
+    className: "process-description"
+  }, "Collaborative feedback loops to polish and perfect every detail. Multiple revision rounds ensure the final product not only meets but exceeds your expectations and achieves your goals.")))))), /*#__PURE__*/React.createElement("section", {
+    id: "testimonials"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "container"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "section-header fade-in-view"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "section-eyebrow"
+  }, "Client Feedback"), /*#__PURE__*/React.createElement("h2", {
+    className: "section-title serif-display"
+  }, "What Clients Say"), /*#__PURE__*/React.createElement("p", {
+    className: "section-description"
+  }, "Trusted by business leaders, creators, and entrepreneurs worldwide.")), /*#__PURE__*/React.createElement("div", {
+    className: "testimonials-container"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "testimonial-item fade-in-view"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "testimonial-text"
+  }, "Working with Rajesh was transformative. He captured our vision perfectly and delivered a manuscript that exceeded all expectations. Professional, reliable, and incredibly talented."), /*#__PURE__*/React.createElement("p", {
+    className: "testimonial-author"
+  }, "\u2014 Business Leader")), /*#__PURE__*/React.createElement("div", {
+    className: "testimonial-item fade-in-view"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "testimonial-text"
+  }, "The scripts created for our YouTube channel were game-changers. Engagement went up significantly, watch time increased, and our audience kept asking for more. Worth every penny."), /*#__PURE__*/React.createElement("p", {
+    className: "testimonial-author"
+  }, "\u2014 Content Creator")), /*#__PURE__*/React.createElement("div", {
+    className: "testimonial-item fade-in-view"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "testimonial-text"
+  }, "Our LinkedIn presence completely transformed. Consistent, strategic content that actually resonates with our target audience. The results speak for themselves."), /*#__PURE__*/React.createElement("p", {
+    className: "testimonial-author"
+  }, "\u2014 Marketing Director"))))), /*#__PURE__*/React.createElement("section", {
+    id: "contact"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "container"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "section-header fade-in-view"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "section-eyebrow"
+  }, "Get In Touch"), /*#__PURE__*/React.createElement("h2", {
+    className: "section-title serif-display"
+  }, "Let's Create Together"), /*#__PURE__*/React.createElement("p", {
+    className: "section-description"
+  }, "Ready to bring your ideas to life? Let's discuss your next project.")), /*#__PURE__*/React.createElement("div", {
+    className: "contact-grid"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "contact-item fade-in-view"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "contact-icon"
+  }, "\u2709\uFE0F"), /*#__PURE__*/React.createElement("div", {
+    className: "contact-label"
+  }, "Email"), /*#__PURE__*/React.createElement("div", {
+    className: "contact-value"
+  }, /*#__PURE__*/React.createElement("a", {
+    href: "mailto:razesh1611@gmail.com"
+  }, "razesh1611@gmail.com"))), /*#__PURE__*/React.createElement("div", {
+    className: "contact-item fade-in-view"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "contact-icon"
+  }, "\uD83D\uDCBC"), /*#__PURE__*/React.createElement("div", {
+    className: "contact-label"
+  }, "LinkedIn"), /*#__PURE__*/React.createElement("div", {
+    className: "contact-value"
+  }, /*#__PURE__*/React.createElement("a", {
+    href: "https://linkedin.com/in/rajeshdbm-content",
+    target: "_blank",
+    rel: "noopener noreferrer"
+  }, "rajeshdbm-content"))), /*#__PURE__*/React.createElement("div", {
+    className: "contact-item fade-in-view"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "contact-icon"
+  }, "\uD83C\uDF0D"), /*#__PURE__*/React.createElement("div", {
+    className: "contact-label"
+  }, "Location"), /*#__PURE__*/React.createElement("div", {
+    className: "contact-value"
+  }, "India (Global)"))), /*#__PURE__*/React.createElement("div", {
+    className: "contact-cta-center fade-in-view"
+  }, /*#__PURE__*/React.createElement("a", {
+    href: "mailto:razesh1611@gmail.com",
+    className: "btn btn-light"
+  }, "Start Your Project \u2192")))), /*#__PURE__*/React.createElement("footer", null, /*#__PURE__*/React.createElement("div", {
+    className: "container"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "footer-brand serif-display"
+  }, "Rajesh Debbarma"), /*#__PURE__*/React.createElement("p", {
+    className: "footer-tagline"
+  }, "\"If you made it this far, thank you. It means my writing kept you company.\""), /*#__PURE__*/React.createElement("div", {
+    className: "footer-divider"
+  }), /*#__PURE__*/React.createElement("p", {
+    className: "footer-copyright"
+  }, "\xA9 ", new Date().getFullYear(), " Rajesh Debbarma. All rights reserved. \u2022 Author of \"The Line Between Us\""))));
+};
+ReactDOM.render(/*#__PURE__*/React.createElement(Portfolio, null), document.getElementById('root'));
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJuYW1lcyI6WyJfUmVhY3QiLCJSZWFjdCIsInVzZVN0YXRlIiwidXNlRWZmZWN0IiwiUG9ydGZvbGlvIiwiX3VzZVN0YXRlIiwiX3VzZVN0YXRlMiIsIl9zbGljZWRUb0FycmF5Iiwic2Nyb2xsZWQiLCJzZXRTY3JvbGxlZCIsIl91c2VTdGF0ZTMiLCJfdXNlU3RhdGU0IiwiYWN0aXZlRmlsdGVyIiwic2V0QWN0aXZlRmlsdGVyIiwiaGFuZGxlU2Nyb2xsIiwid2luZG93Iiwic2Nyb2xsWSIsImVsZW1lbnRzIiwiZG9jdW1lbnQiLCJxdWVyeVNlbGVjdG9yQWxsIiwiZm9yRWFjaCIsImVsIiwicmVjdCIsImdldEJvdW5kaW5nQ2xpZW50UmVjdCIsInRvcCIsImlubmVySGVpZ2h0IiwiY2xhc3NMaXN0IiwiYWRkIiwiYWRkRXZlbnRMaXN0ZW5lciIsInJlbW92ZUV2ZW50TGlzdGVuZXIiLCJzY3JvbGxUbyIsImlkIiwiX2RvY3VtZW50JGdldEVsZW1lbnRCIiwiZ2V0RWxlbWVudEJ5SWQiLCJzY3JvbGxJbnRvVmlldyIsImJlaGF2aW9yIiwicG9ydGZvbGlvSXRlbXMiLCJjYXRlZ29yeSIsImljb24iLCJ0aXRsZSIsImRlc2NyaXB0aW9uIiwibWV0YSIsInZhbHVlIiwibGFiZWwiLCJmaWx0ZXJlZEl0ZW1zIiwiZmlsdGVyIiwiaXRlbSIsImNyZWF0ZUVsZW1lbnQiLCJGcmFnbWVudCIsImNsYXNzTmFtZSIsIm9uQ2xpY2siLCJjb25jYXQiLCJtYXAiLCJpbmRleCIsImtleSIsImkiLCJocmVmIiwidGFyZ2V0IiwicmVsIiwiRGF0ZSIsImdldEZ1bGxZZWFyIiwiUmVhY3RET00iLCJyZW5kZXIiXSwic291cmNlcyI6WyJJbmxpbmUgQmFiZWwgc2NyaXB0Il0sInNvdXJjZXNDb250ZW50IjpbIlxuICAgICAgICBjb25zdCB7IHVzZVN0YXRlLCB1c2VFZmZlY3QgfSA9IFJlYWN0O1xuXG4gICAgICAgIGNvbnN0IFBvcnRmb2xpbyA9ICgpID0+IHtcbiAgICAgICAgICAgIGNvbnN0IFtzY3JvbGxlZCwgc2V0U2Nyb2xsZWRdID0gdXNlU3RhdGUoZmFsc2UpO1xuICAgICAgICAgICAgY29uc3QgW2FjdGl2ZUZpbHRlciwgc2V0QWN0aXZlRmlsdGVyXSA9IHVzZVN0YXRlKCdhbGwnKTtcblxuICAgICAgICAgICAgdXNlRWZmZWN0KCgpID0+IHtcbiAgICAgICAgICAgICAgICBjb25zdCBoYW5kbGVTY3JvbGwgPSAoKSA9PiB7XG4gICAgICAgICAgICAgICAgICAgIHNldFNjcm9sbGVkKHdpbmRvdy5zY3JvbGxZID4gNTApO1xuICAgICAgICAgICAgICAgICAgICBcbiAgICAgICAgICAgICAgICAgICAgY29uc3QgZWxlbWVudHMgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKCcuZmFkZS1pbi12aWV3Jyk7XG4gICAgICAgICAgICAgICAgICAgIGVsZW1lbnRzLmZvckVhY2goZWwgPT4ge1xuICAgICAgICAgICAgICAgICAgICAgICAgY29uc3QgcmVjdCA9IGVsLmdldEJvdW5kaW5nQ2xpZW50UmVjdCgpO1xuICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHJlY3QudG9wIDwgd2luZG93LmlubmVySGVpZ2h0IC0gMTAwKSB7XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgZWwuY2xhc3NMaXN0LmFkZCgndmlzaWJsZScpO1xuICAgICAgICAgICAgICAgICAgICAgICAgfVxuICAgICAgICAgICAgICAgICAgICB9KTtcbiAgICAgICAgICAgICAgICB9O1xuXG4gICAgICAgICAgICAgICAgd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoJ3Njcm9sbCcsIGhhbmRsZVNjcm9sbCk7XG4gICAgICAgICAgICAgICAgaGFuZGxlU2Nyb2xsKCk7XG4gICAgICAgICAgICAgICAgcmV0dXJuICgpID0+IHdpbmRvdy5yZW1vdmVFdmVudExpc3RlbmVyKCdzY3JvbGwnLCBoYW5kbGVTY3JvbGwpO1xuICAgICAgICAgICAgfSwgW10pO1xuXG4gICAgICAgICAgICBjb25zdCBzY3JvbGxUbyA9IChpZCkgPT4ge1xuICAgICAgICAgICAgICAgIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKGlkKT8uc2Nyb2xsSW50b1ZpZXcoeyBiZWhhdmlvcjogJ3Ntb290aCcgfSk7XG4gICAgICAgICAgICB9O1xuXG4gICAgICAgICAgICBjb25zdCBwb3J0Zm9saW9JdGVtcyA9IFtcbiAgICAgICAgICAgICAgICB7XG4gICAgICAgICAgICAgICAgICAgIGNhdGVnb3J5OiAnYm9va3MnLFxuICAgICAgICAgICAgICAgICAgICBpY29uOiAn8J+TmicsXG4gICAgICAgICAgICAgICAgICAgIHRpdGxlOiAnQnVzaW5lc3MgTGVhZGVyc2hpcCBHdWlkZScsXG4gICAgICAgICAgICAgICAgICAgIGRlc2NyaXB0aW9uOiAnQ29tcHJlaGVuc2l2ZSBsZWFkZXJzaGlwIGJvb2sgZm9yIGV4ZWN1dGl2ZXMgY292ZXJpbmcgc3RyYXRlZ2ljIGZyYW1ld29ya3MsIHRlYW0gZHluYW1pY3MsIGFuZCBvcmdhbml6YXRpb25hbCB0cmFuc2Zvcm1hdGlvbiBtZXRob2RvbG9naWVzLicsXG4gICAgICAgICAgICAgICAgICAgIG1ldGE6IFtcbiAgICAgICAgICAgICAgICAgICAgICAgIHsgdmFsdWU6ICc3NSwwMDAnLCBsYWJlbDogJ1dvcmRzJyB9LFxuICAgICAgICAgICAgICAgICAgICAgICAgeyB2YWx1ZTogJzYgTW9udGhzJywgbGFiZWw6ICdUaW1lbGluZScgfVxuICAgICAgICAgICAgICAgICAgICBdXG4gICAgICAgICAgICAgICAgfSxcbiAgICAgICAgICAgICAgICB7XG4gICAgICAgICAgICAgICAgICAgIGNhdGVnb3J5OiAnYm9va3MnLFxuICAgICAgICAgICAgICAgICAgICBpY29uOiAn8J+TlicsXG4gICAgICAgICAgICAgICAgICAgIHRpdGxlOiAnUGVyc29uYWwgR3Jvd3RoIE1hbnVhbCcsXG4gICAgICAgICAgICAgICAgICAgIGRlc2NyaXB0aW9uOiAnVHJhbnNmb3JtYXRpdmUgc2VsZi1oZWxwIGd1aWRlIGZvY3VzaW5nIG9uIGhhYml0IGZvcm1hdGlvbiwgbWluZHNldCBkZXZlbG9wbWVudCwgYW5kIGFjdGlvbmFibGUgc3RyYXRlZ2llcyBmb3Igc3VzdGFpbmVkIHBlcnNvbmFsIGdyb3d0aC4nLFxuICAgICAgICAgICAgICAgICAgICBtZXRhOiBbXG4gICAgICAgICAgICAgICAgICAgICAgICB7IHZhbHVlOiAnNjAsMDAwJywgbGFiZWw6ICdXb3JkcycgfSxcbiAgICAgICAgICAgICAgICAgICAgICAgIHsgdmFsdWU6ICc0IE1vbnRocycsIGxhYmVsOiAnVGltZWxpbmUnIH1cbiAgICAgICAgICAgICAgICAgICAgXVxuICAgICAgICAgICAgICAgIH0sXG4gICAgICAgICAgICAgICAge1xuICAgICAgICAgICAgICAgICAgICBjYXRlZ29yeTogJ3NjcmlwdHMnLFxuICAgICAgICAgICAgICAgICAgICBpY29uOiAn8J+OrCcsXG4gICAgICAgICAgICAgICAgICAgIHRpdGxlOiAnRWR1Y2F0aW9uYWwgWW91VHViZSBTZXJpZXMnLFxuICAgICAgICAgICAgICAgICAgICBkZXNjcmlwdGlvbjogJ0NvbXBsZXRlIHNlcmllcyBvZiAxNSBzdHJ1Y3R1cmVkIGVkdWNhdGlvbmFsIHNjcmlwdHMgZm9yIGJ1c2luZXNzIGNoYW5uZWwsIGNvdmVyaW5nIGVudHJlcHJlbmV1cnNoaXAgZnVuZGFtZW50YWxzIGFuZCBncm93dGggc3RyYXRlZ2llcy4nLFxuICAgICAgICAgICAgICAgICAgICBtZXRhOiBbXG4gICAgICAgICAgICAgICAgICAgICAgICB7IHZhbHVlOiAnMTUgU2NyaXB0cycsIGxhYmVsOiAnRGVsaXZlcmVkJyB9LFxuICAgICAgICAgICAgICAgICAgICAgICAgeyB2YWx1ZTogJzEwLTEyIG1pbicsIGxhYmVsOiAnRWFjaCBWaWRlbycgfVxuICAgICAgICAgICAgICAgICAgICBdXG4gICAgICAgICAgICAgICAgfSxcbiAgICAgICAgICAgICAgICB7XG4gICAgICAgICAgICAgICAgICAgIGNhdGVnb3J5OiAnc2NyaXB0cycsXG4gICAgICAgICAgICAgICAgICAgIGljb246ICfwn5O6JyxcbiAgICAgICAgICAgICAgICAgICAgdGl0bGU6ICdWaWRlbyBTYWxlcyBMZXR0ZXInLFxuICAgICAgICAgICAgICAgICAgICBkZXNjcmlwdGlvbjogJ0hpZ2gtY29udmVydGluZyBWU0wgc2NyaXB0IGZvciBwcmVtaXVtIGNvdXJzZSBsYXVuY2gsIHN0cmF0ZWdpY2FsbHkgc3RydWN0dXJlZCB0byBlbmdhZ2Ugdmlld2VycyBhbmQgZHJpdmUgY29udmVyc2lvbnMuJyxcbiAgICAgICAgICAgICAgICAgICAgbWV0YTogW1xuICAgICAgICAgICAgICAgICAgICAgICAgeyB2YWx1ZTogJzI1IE1pbnV0ZXMnLCBsYWJlbDogJ0R1cmF0aW9uJyB9LFxuICAgICAgICAgICAgICAgICAgICAgICAgeyB2YWx1ZTogJ0hpZ2ggUk9JJywgbGFiZWw6ICdQZXJmb3JtYW5jZScgfVxuICAgICAgICAgICAgICAgICAgICBdXG4gICAgICAgICAgICAgICAgfSxcbiAgICAgICAgICAgICAgICB7XG4gICAgICAgICAgICAgICAgICAgIGNhdGVnb3J5OiAnc29jaWFsJyxcbiAgICAgICAgICAgICAgICAgICAgaWNvbjogJ/CfkrwnLFxuICAgICAgICAgICAgICAgICAgICB0aXRsZTogJ0xpbmtlZEluIFN0cmF0ZWd5IFN5c3RlbScsXG4gICAgICAgICAgICAgICAgICAgIGRlc2NyaXB0aW9uOiAnQ29tcHJlaGVuc2l2ZSA5MC1kYXkgTGlua2VkSW4gY29udGVudCBjYWxlbmRhciBpbmNsdWRpbmcgZGFpbHkgcG9zdHMsIHdlZWtseSBjYXJvdXNlbHMsIGFuZCBtb250aGx5IGxvbmctZm9ybSBhcnRpY2xlcyBmb3IgdGhvdWdodCBsZWFkZXJzaGlwLicsXG4gICAgICAgICAgICAgICAgICAgIG1ldGE6IFtcbiAgICAgICAgICAgICAgICAgICAgICAgIHsgdmFsdWU6ICc5MCsgUG9zdHMnLCBsYWJlbDogJ0NyZWF0ZWQnIH0sXG4gICAgICAgICAgICAgICAgICAgICAgICB7IHZhbHVlOiAnMTIgQXJ0aWNsZXMnLCBsYWJlbDogJ1B1Ymxpc2hlZCcgfVxuICAgICAgICAgICAgICAgICAgICBdXG4gICAgICAgICAgICAgICAgfSxcbiAgICAgICAgICAgICAgICB7XG4gICAgICAgICAgICAgICAgICAgIGNhdGVnb3J5OiAnc29jaWFsJyxcbiAgICAgICAgICAgICAgICAgICAgaWNvbjogJ/Cfk7EnLFxuICAgICAgICAgICAgICAgICAgICB0aXRsZTogJ011bHRpLVBsYXRmb3JtIENhbXBhaWduJyxcbiAgICAgICAgICAgICAgICAgICAgZGVzY3JpcHRpb246ICdJbnRlZ3JhdGVkIHNvY2lhbCBtZWRpYSBjYW1wYWlnbiBmb3IgcHJvZHVjdCBsYXVuY2ggc3Bhbm5pbmcgTGlua2VkSW4sIEluc3RhZ3JhbSwgYW5kIFR3aXR0ZXIgd2l0aCBjb2hlc2l2ZSBtZXNzYWdpbmcuJyxcbiAgICAgICAgICAgICAgICAgICAgbWV0YTogW1xuICAgICAgICAgICAgICAgICAgICAgICAgeyB2YWx1ZTogJzYwKyBQaWVjZXMnLCBsYWJlbDogJ0NvbnRlbnQnIH0sXG4gICAgICAgICAgICAgICAgICAgICAgICB7IHZhbHVlOiAnMyBQbGF0Zm9ybXMnLCBsYWJlbDogJ0NvdmVyYWdlJyB9XG4gICAgICAgICAgICAgICAgICAgIF1cbiAgICAgICAgICAgICAgICB9XG4gICAgICAgICAgICBdO1xuXG4gICAgICAgICAgICBjb25zdCBmaWx0ZXJlZEl0ZW1zID0gYWN0aXZlRmlsdGVyID09PSAnYWxsJyBcbiAgICAgICAgICAgICAgICA/IHBvcnRmb2xpb0l0ZW1zIFxuICAgICAgICAgICAgICAgIDogcG9ydGZvbGlvSXRlbXMuZmlsdGVyKGl0ZW0gPT4gaXRlbS5jYXRlZ29yeSA9PT0gYWN0aXZlRmlsdGVyKTtcblxuICAgICAgICAgICAgcmV0dXJuIChcbiAgICAgICAgICAgICAgICA8PlxuICAgICAgICAgICAgICAgICAgICA8bmF2IGNsYXNzTmFtZT17c2Nyb2xsZWQgPyAnc2Nyb2xsZWQnIDogJyd9PlxuICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJjb250YWluZXJcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cIm5hdi1icmFuZFwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cIm5hdi1sb2dvXCIgb25DbGljaz17KCkgPT4gc2Nyb2xsVG8oJ2hvbWUnKX0+UkQ8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJuYXYtbmFtZVwiPlJhamVzaCBEZWJiYXJtYTwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDx1bCBjbGFzc05hbWU9XCJuYXYtbGlua3NcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGxpPjxhIG9uQ2xpY2s9eygpID0+IHNjcm9sbFRvKCdob21lJyl9PkhvbWU8L2E+PC9saT5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGxpPjxhIG9uQ2xpY2s9eygpID0+IHNjcm9sbFRvKCdleHBlcnRpc2UnKX0+RXhwZXJ0aXNlPC9hPjwvbGk+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxsaT48YSBvbkNsaWNrPXsoKSA9PiBzY3JvbGxUbygnd29yaycpfT5Qb3J0Zm9saW88L2E+PC9saT5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGxpPjxhIG9uQ2xpY2s9eygpID0+IHNjcm9sbFRvKCdwcm9jZXNzJyl9PlByb2Nlc3M8L2E+PC9saT5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGxpPjxhIG9uQ2xpY2s9eygpID0+IHNjcm9sbFRvKCdjb250YWN0Jyl9IGNsYXNzTmFtZT1cIm5hdi1jdGFcIj5HZXQgSW4gVG91Y2g8L2E+PC9saT5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L3VsPlxuICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgIDwvbmF2PlxuXG4gICAgICAgICAgICAgICAgICAgIDxzZWN0aW9uIGlkPVwiaG9tZVwiIGNsYXNzTmFtZT1cImhlcm9cIj5cbiAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiY29udGFpbmVyXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJoZXJvLWdyaWRcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJoZXJvLWNvbnRlbnRcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiaGVyby1leWVicm93XCI+TWFzdGVyIFdyaXRlciAmIENvbnRlbnQgU3RyYXRlZ2lzdDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGgxIGNsYXNzTmFtZT1cInNlcmlmLWRpc3BsYXlcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBDcmFmdGluZyA8c3BhbiBjbGFzc05hbWU9XCJhY2NlbnRcIj5TdG9yaWVzPC9zcGFuPjxici8+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgVGhhdCBNYXR0ZXIuXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2gxPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPVwiaGVyby1zdWJ0aXRsZVwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFNwZWNpYWxpemluZyBpbiBCb29rcyDigKIgU2NyaXB0cyDigKIgU29jaWFsIE1lZGlhIENvbnRlbnRcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvcD5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cImhlcm8tZGVzY3JpcHRpb25cIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBXaXRoIG92ZXIgYSBkZWNhZGUgb2YgZXhwZXJpZW5jZSwgSSB0cmFuc2Zvcm0gaWRlYXMgaW50byBjb21wZWxsaW5nIG5hcnJhdGl2ZXMgXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGhhdCBjYXB0aXZhdGUgYXVkaWVuY2VzLCBidWlsZCBicmFuZHMsIGFuZCBkcml2ZSBtZWFzdXJhYmxlIHJlc3VsdHMgYWNyb3NzIG11bHRpcGxlIHBsYXRmb3Jtcy5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvcD5cblxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJoZXJvLXN0YXRzXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJzdGF0LWl0ZW1cIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJzdGF0LW51bWJlclwiPjIwKzwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInN0YXQtbGFiZWxcIj5Cb29rcyBXcml0dGVuPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJzdGF0LWl0ZW1cIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJzdGF0LW51bWJlclwiPjIwMCs8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJzdGF0LWxhYmVsXCI+Q29udGVudCBQaWVjZXM8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInN0YXQtaXRlbVwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInN0YXQtbnVtYmVyXCI+MTArPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwic3RhdC1sYWJlbFwiPlllYXJzIEV4cGVyaWVuY2U8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImhlcm8tYWN0aW9uc1wiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxhIG9uQ2xpY2s9eygpID0+IHNjcm9sbFRvKCd3b3JrJyl9IGNsYXNzTmFtZT1cImJ0biBidG4tcHJpbWFyeVwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBWaWV3IFBvcnRmb2xpbyDihpJcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2E+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGEgb25DbGljaz17KCkgPT4gc2Nyb2xsVG8oJ2NvbnRhY3QnKX0gY2xhc3NOYW1lPVwiYnRuIGJ0bi1zZWNvbmRhcnlcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgU3RhcnQgYSBQcm9qZWN0XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9hPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiaGVyby12aXN1YWxcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiaGVyby1jYXJkXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJjYXJkLWljb25cIj7inI3vuI88L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9XCJjYXJkLXF1b3RlIHNlcmlmLWVsZWdhbnRcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgXCJFdmVyeSB3b3JkIG1hdHRlcnMuIEV2ZXJ5IHN0b3J5IGRlc2VydmVzIHRvIGJlIHRvbGQgd2l0aCBjbGFyaXR5LCBcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcHVycG9zZSwgYW5kIGltcGFjdC5cIlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvcD5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9XCJjYXJkLWF1dGhvclwiPuKAlCBSYWplc2ggRGViYmFybWE8L3A+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiZmxvYXRpbmctZWxlbWVudCBmbG9hdGluZy10b3BcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9XCJmbG9hdGluZy1pY29uXCI+8J+Tljwvc3Bhbj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBBdXRob3I6IFwiVGhlIExpbmUgQmV0d2VlbiBVc1wiXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiZmxvYXRpbmctZWxlbWVudCBmbG9hdGluZy1ib3R0b21cIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9XCJmbG9hdGluZy1pY29uXCI+8J+MjTwvc3Bhbj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBCYXNlZCBpbiBJbmRpYSDigKIgV29ya2luZyBHbG9iYWxseVxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgIDwvc2VjdGlvbj5cblxuICAgICAgICAgICAgICAgICAgICA8c2VjdGlvbiBpZD1cImV4cGVydGlzZVwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJjb250YWluZXJcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInNlY3Rpb24taGVhZGVyIGZhZGUtaW4tdmlld1wiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInNlY3Rpb24tZXllYnJvd1wiPldoYXQgSSBEbyBCZXN0PC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxoMiBjbGFzc05hbWU9XCJzZWN0aW9uLXRpdGxlIHNlcmlmLWRpc3BsYXlcIj5UaHJlZSBDb3JlIFNwZWNpYWxpemF0aW9uczwvaDI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cInNlY3Rpb24tZGVzY3JpcHRpb25cIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEkgZm9jdXMgb24gdGhyZWUgcG93ZXJmdWwgbWVkaXVtcyB0aGF0IGhlbHAgYnVzaW5lc3NlcyBhbmQgaW5kaXZpZHVhbHMgXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzaGFyZSB0aGVpciBzdG9yaWVzLCBlc3RhYmxpc2ggYXV0aG9yaXR5LCBhbmQgY29ubmVjdCB3aXRoIGF1ZGllbmNlcy5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9wPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJleHBlcnRpc2UtZ3JpZFwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImV4cGVydGlzZS1jYXJkIGZhZGUtaW4tdmlld1wiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJleHBlcnRpc2UtaWNvbi13cmFwcGVyXCI+8J+TmjwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGgzIGNsYXNzTmFtZT1cImV4cGVydGlzZS10aXRsZSBzZXJpZi1lbGVnYW50XCI+Qm9va3M8L2gzPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPVwiZXhwZXJ0aXNlLWRlc2NcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBGcm9tIGJ1c2luZXNzIGxlYWRlcnNoaXAgZ3VpZGVzIHRvIHBlcnNvbmFsIGRldmVsb3BtZW50IG5hcnJhdGl2ZXMsIFxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEkgY3JlYXRlIHB1Ymxpc2hlZCB3b3JrcyB0aGF0IGVzdGFibGlzaCBhdXRob3JpdHkgYW5kIGxlYXZlIGxhc3RpbmcgaW1wYWN0LlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9wPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJleHBlcnRpc2UtbWV0cmljXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJtZXRyaWMtbnVtYmVyXCI+MjArPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJtZXRyaWMtbGFiZWxcIj5Cb29rcyBXcml0dGVuPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJleHBlcnRpc2UtY2FyZCBmYWRlLWluLXZpZXdcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiZXhwZXJ0aXNlLWljb24td3JhcHBlclwiPvCfjqw8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxoMyBjbGFzc05hbWU9XCJleHBlcnRpc2UtdGl0bGUgc2VyaWYtZWxlZ2FudFwiPlNjcmlwdHM8L2gzPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPVwiZXhwZXJ0aXNlLWRlc2NcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBFbmdhZ2luZyB2aWRlbyBzY3JpcHRzIGZvciBZb3VUdWJlLCBlZHVjYXRpb25hbCBjb250ZW50LCBWU0xzLCBhbmQgY291cnNlcyBcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aGF0IGNhcHRpdmF0ZSBhdWRpZW5jZXMgYW5kIGRyaXZlIGFjdGlvbi5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvcD5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiZXhwZXJ0aXNlLW1ldHJpY1wiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwibWV0cmljLW51bWJlclwiPjUwKzwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwibWV0cmljLWxhYmVsXCI+U2NyaXB0cyBEZWxpdmVyZWQ8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cblxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImV4cGVydGlzZS1jYXJkIGZhZGUtaW4tdmlld1wiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJleHBlcnRpc2UtaWNvbi13cmFwcGVyXCI+8J+TsTwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGgzIGNsYXNzTmFtZT1cImV4cGVydGlzZS10aXRsZSBzZXJpZi1lbGVnYW50XCI+U29jaWFsIE1lZGlhPC9oMz5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cImV4cGVydGlzZS1kZXNjXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgU3RyYXRlZ2ljIExpbmtlZEluIGNvbnRlbnQsIG11bHRpLXBsYXRmb3JtIGNhbXBhaWducywgYW5kIGNvbnRlbnQgY2FsZW5kYXJzIFxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRoYXQgYnVpbGQgYnJhbmRzIGFuZCBlbmdhZ2UgY29tbXVuaXRpZXMuXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L3A+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImV4cGVydGlzZS1tZXRyaWNcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cIm1ldHJpYy1udW1iZXJcIj4xNTArPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJtZXRyaWMtbGFiZWxcIj5Db250ZW50IFBpZWNlczwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgIDwvc2VjdGlvbj5cblxuICAgICAgICAgICAgICAgICAgICA8c2VjdGlvbiBpZD1cIndvcmtcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiY29udGFpbmVyXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJzZWN0aW9uLWhlYWRlciBmYWRlLWluLXZpZXdcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJzZWN0aW9uLWV5ZWJyb3dcIj5GZWF0dXJlZCBXb3JrPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxoMiBjbGFzc05hbWU9XCJzZWN0aW9uLXRpdGxlIHNlcmlmLWRpc3BsYXlcIj5Qb3J0Zm9saW8gU2hvd2Nhc2U8L2gyPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9XCJzZWN0aW9uLWRlc2NyaXB0aW9uXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBSZWFsIHByb2plY3RzLiBSZWFsIHJlc3VsdHMuIEV4cGxvcmUgZXhhbXBsZXMgb2YgbXkgd29yayBhY3Jvc3MgZGlmZmVyZW50IGZvcm1hdHMuXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvcD5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cblxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwicG9ydGZvbGlvLWZpbHRlcnNcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGJ1dHRvbiBcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT17YGZpbHRlci1idG4gJHthY3RpdmVGaWx0ZXIgPT09ICdhbGwnID8gJ2FjdGl2ZScgOiAnJ31gfVxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gc2V0QWN0aXZlRmlsdGVyKCdhbGwnKX1cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQWxsIFdvcmtcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9idXR0b24+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxidXR0b24gXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjbGFzc05hbWU9e2BmaWx0ZXItYnRuICR7YWN0aXZlRmlsdGVyID09PSAnYm9va3MnID8gJ2FjdGl2ZScgOiAnJ31gfVxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gc2V0QWN0aXZlRmlsdGVyKCdib29rcycpfVxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDwn5OaIEJvb2tzXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvYnV0dG9uPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8YnV0dG9uIFxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPXtgZmlsdGVyLWJ0biAke2FjdGl2ZUZpbHRlciA9PT0gJ3NjcmlwdHMnID8gJ2FjdGl2ZScgOiAnJ31gfVxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gc2V0QWN0aXZlRmlsdGVyKCdzY3JpcHRzJyl9XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgID5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIPCfjqwgU2NyaXB0c1xuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2J1dHRvbj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGJ1dHRvbiBcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT17YGZpbHRlci1idG4gJHthY3RpdmVGaWx0ZXIgPT09ICdzb2NpYWwnID8gJ2FjdGl2ZScgOiAnJ31gfVxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gc2V0QWN0aXZlRmlsdGVyKCdzb2NpYWwnKX1cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg8J+TsSBTb2NpYWwgTWVkaWFcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9idXR0b24+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInBvcnRmb2xpby1ncmlkXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHtmaWx0ZXJlZEl0ZW1zLm1hcCgoaXRlbSwgaW5kZXgpID0+IChcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYga2V5PXtpbmRleH0gY2xhc3NOYW1lPVwicG9ydGZvbGlvLWl0ZW0gZmFkZS1pbi12aWV3XCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJwb3J0Zm9saW8taW1hZ2VcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPVwicG9ydGZvbGlvLWljb25cIj57aXRlbS5pY29ufTwvc3Bhbj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInBvcnRmb2xpby1jb250ZW50XCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT1cInBvcnRmb2xpby1jYXRlZ29yeVwiPntpdGVtLmNhdGVnb3J5fTwvc3Bhbj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGgzIGNsYXNzTmFtZT1cInBvcnRmb2xpby10aXRsZVwiPntpdGVtLnRpdGxlfTwvaDM+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cInBvcnRmb2xpby1kZXNjXCI+e2l0ZW0uZGVzY3JpcHRpb259PC9wPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInBvcnRmb2xpby1tZXRhXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB7aXRlbS5tZXRhLm1hcCgobWV0YSwgaSkgPT4gKFxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYga2V5PXtpfSBjbGFzc05hbWU9XCJtZXRhLWl0ZW1cIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJtZXRhLXZhbHVlXCI+e21ldGEudmFsdWV9PC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwibWV0YS1sYWJlbFwiPnttZXRhLmxhYmVsfTwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKSl9XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICkpfVxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgIDwvc2VjdGlvbj5cblxuICAgICAgICAgICAgICAgICAgICA8c2VjdGlvbiBpZD1cInByb2Nlc3NcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiY29udGFpbmVyXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJzZWN0aW9uLWhlYWRlciBmYWRlLWluLXZpZXdcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJzZWN0aW9uLWV5ZWJyb3dcIj5Ib3cgSSBXb3JrPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxoMiBjbGFzc05hbWU9XCJzZWN0aW9uLXRpdGxlIHNlcmlmLWRpc3BsYXlcIj5NeSBDcmVhdGl2ZSBQcm9jZXNzPC9oMj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPVwic2VjdGlvbi1kZXNjcmlwdGlvblwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQSBwcm92ZW4sIHN5c3RlbWF0aWMgYXBwcm9hY2ggdG8gY3JlYXRpbmcgY29udGVudCB0aGF0IGRlbGl2ZXJzIGV4Y2VwdGlvbmFsIHJlc3VsdHMuXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvcD5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cblxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwicHJvY2Vzcy1jb250YWluZXJcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJwcm9jZXNzLWl0ZW0gZmFkZS1pbi12aWV3XCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInByb2Nlc3MtbnVtYmVyLXdyYXBwZXJcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInByb2Nlc3MtbnVtYmVyIHNlcmlmLWRpc3BsYXlcIj4xPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwicHJvY2Vzcy1jb250ZW50XCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGgzIGNsYXNzTmFtZT1cInByb2Nlc3MtdGl0bGVcIj5EaXNjb3ZlcnkgJiBTdHJhdGVneTwvaDM+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPVwicHJvY2Vzcy1kZXNjcmlwdGlvblwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBEZWVwIGRpdmUgaW50byB5b3VyIGdvYWxzLCBhdWRpZW5jZSwgYW5kIG1lc3NhZ2UuIFdlIGFsaWduIG9uIG9iamVjdGl2ZXMsIFxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0b25lLCBhbmQgZGVsaXZlcmFibGVzIHRvIGVuc3VyZSB0aGUgY29udGVudCBzZXJ2ZXMgeW91ciBzdHJhdGVnaWMgdmlzaW9uIFxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmQgYnVzaW5lc3Mgb2JqZWN0aXZlcy5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L3A+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJwcm9jZXNzLWl0ZW0gZmFkZS1pbi12aWV3XCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInByb2Nlc3MtbnVtYmVyLXdyYXBwZXJcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInByb2Nlc3MtbnVtYmVyIHNlcmlmLWRpc3BsYXlcIj4yPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwicHJvY2Vzcy1jb250ZW50XCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGgzIGNsYXNzTmFtZT1cInByb2Nlc3MtdGl0bGVcIj5SZXNlYXJjaCAmIFBsYW5uaW5nPC9oMz5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9XCJwcm9jZXNzLWRlc2NyaXB0aW9uXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIENvbXByZWhlbnNpdmUgcmVzZWFyY2ggaW50byB5b3VyIGluZHVzdHJ5LCBjb21wZXRpdG9ycywgYW5kIHRhcmdldCBhdWRpZW5jZS4gXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIENyZWF0aW5nIGRldGFpbGVkIG91dGxpbmVzLCBmcmFtZXdvcmtzLCBhbmQgY29udGVudCBzdHJhdGVnaWVzIHRoYXQgZXN0YWJsaXNoIFxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhIHNvbGlkIGZvdW5kYXRpb24uXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9wPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwicHJvY2Vzcy1pdGVtIGZhZGUtaW4tdmlld1wiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJwcm9jZXNzLW51bWJlci13cmFwcGVyXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJwcm9jZXNzLW51bWJlciBzZXJpZi1kaXNwbGF5XCI+MzwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInByb2Nlc3MtY29udGVudFwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxoMyBjbGFzc05hbWU9XCJwcm9jZXNzLXRpdGxlXCI+Q3JlYXRpb24gJiBXcml0aW5nPC9oMz5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9XCJwcm9jZXNzLWRlc2NyaXB0aW9uXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIENyYWZ0aW5nIGNvbXBlbGxpbmcgY29udGVudCB3aXRoIG1ldGljdWxvdXMgYXR0ZW50aW9uIHRvIHZvaWNlLCBjbGFyaXR5LCBhbmQgXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVuZ2FnZW1lbnQuIFJlZ3VsYXIgY2hlY2staW5zIGFuZCBwcm9ncmVzcyB1cGRhdGVzIGVuc3VyZSB3ZSBzdGF5IHBlcmZlY3RseSBcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYWxpZ25lZCB0aHJvdWdob3V0IHRoZSBjcmVhdGl2ZSBwcm9jZXNzLlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvcD5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cblxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInByb2Nlc3MtaXRlbSBmYWRlLWluLXZpZXdcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwicHJvY2Vzcy1udW1iZXItd3JhcHBlclwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwicHJvY2Vzcy1udW1iZXIgc2VyaWYtZGlzcGxheVwiPjQ8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJwcm9jZXNzLWNvbnRlbnRcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8aDMgY2xhc3NOYW1lPVwicHJvY2Vzcy10aXRsZVwiPlJldmlldyAmIFJlZmluZW1lbnQ8L2gzPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cInByb2Nlc3MtZGVzY3JpcHRpb25cIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQ29sbGFib3JhdGl2ZSBmZWVkYmFjayBsb29wcyB0byBwb2xpc2ggYW5kIHBlcmZlY3QgZXZlcnkgZGV0YWlsLiBNdWx0aXBsZSBcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcmV2aXNpb24gcm91bmRzIGVuc3VyZSB0aGUgZmluYWwgcHJvZHVjdCBub3Qgb25seSBtZWV0cyBidXQgZXhjZWVkcyB5b3VyIFxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBleHBlY3RhdGlvbnMgYW5kIGFjaGlldmVzIHlvdXIgZ29hbHMuXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9wPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgIDwvc2VjdGlvbj5cblxuICAgICAgICAgICAgICAgICAgICA8c2VjdGlvbiBpZD1cInRlc3RpbW9uaWFsc1wiPlxuICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJjb250YWluZXJcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInNlY3Rpb24taGVhZGVyIGZhZGUtaW4tdmlld1wiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInNlY3Rpb24tZXllYnJvd1wiPkNsaWVudCBGZWVkYmFjazwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8aDIgY2xhc3NOYW1lPVwic2VjdGlvbi10aXRsZSBzZXJpZi1kaXNwbGF5XCI+V2hhdCBDbGllbnRzIFNheTwvaDI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cInNlY3Rpb24tZGVzY3JpcHRpb25cIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRydXN0ZWQgYnkgYnVzaW5lc3MgbGVhZGVycywgY3JlYXRvcnMsIGFuZCBlbnRyZXByZW5ldXJzIHdvcmxkd2lkZS5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9wPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJ0ZXN0aW1vbmlhbHMtY29udGFpbmVyXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwidGVzdGltb25pYWwtaXRlbSBmYWRlLWluLXZpZXdcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cInRlc3RpbW9uaWFsLXRleHRcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBXb3JraW5nIHdpdGggUmFqZXNoIHdhcyB0cmFuc2Zvcm1hdGl2ZS4gSGUgY2FwdHVyZWQgb3VyIHZpc2lvbiBwZXJmZWN0bHkgXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kIGRlbGl2ZXJlZCBhIG1hbnVzY3JpcHQgdGhhdCBleGNlZWRlZCBhbGwgZXhwZWN0YXRpb25zLiBQcm9mZXNzaW9uYWwsIFxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlbGlhYmxlLCBhbmQgaW5jcmVkaWJseSB0YWxlbnRlZC5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvcD5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cInRlc3RpbW9uaWFsLWF1dGhvclwiPuKAlCBCdXNpbmVzcyBMZWFkZXI8L3A+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwidGVzdGltb25pYWwtaXRlbSBmYWRlLWluLXZpZXdcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cInRlc3RpbW9uaWFsLXRleHRcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBUaGUgc2NyaXB0cyBjcmVhdGVkIGZvciBvdXIgWW91VHViZSBjaGFubmVsIHdlcmUgZ2FtZS1jaGFuZ2Vycy4gRW5nYWdlbWVudCBcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB3ZW50IHVwIHNpZ25pZmljYW50bHksIHdhdGNoIHRpbWUgaW5jcmVhc2VkLCBhbmQgb3VyIGF1ZGllbmNlIGtlcHQgYXNraW5nIFxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvciBtb3JlLiBXb3J0aCBldmVyeSBwZW5ueS5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvcD5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cInRlc3RpbW9uaWFsLWF1dGhvclwiPuKAlCBDb250ZW50IENyZWF0b3I8L3A+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwidGVzdGltb25pYWwtaXRlbSBmYWRlLWluLXZpZXdcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cInRlc3RpbW9uaWFsLXRleHRcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBPdXIgTGlua2VkSW4gcHJlc2VuY2UgY29tcGxldGVseSB0cmFuc2Zvcm1lZC4gQ29uc2lzdGVudCwgc3RyYXRlZ2ljIGNvbnRlbnQgXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGhhdCBhY3R1YWxseSByZXNvbmF0ZXMgd2l0aCBvdXIgdGFyZ2V0IGF1ZGllbmNlLiBUaGUgcmVzdWx0cyBzcGVhayBmb3IgdGhlbXNlbHZlcy5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvcD5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cInRlc3RpbW9uaWFsLWF1dGhvclwiPuKAlCBNYXJrZXRpbmcgRGlyZWN0b3I8L3A+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgIDwvc2VjdGlvbj5cblxuICAgICAgICAgICAgICAgICAgICA8c2VjdGlvbiBpZD1cImNvbnRhY3RcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiY29udGFpbmVyXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJzZWN0aW9uLWhlYWRlciBmYWRlLWluLXZpZXdcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJzZWN0aW9uLWV5ZWJyb3dcIj5HZXQgSW4gVG91Y2g8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGgyIGNsYXNzTmFtZT1cInNlY3Rpb24tdGl0bGUgc2VyaWYtZGlzcGxheVwiPkxldCdzIENyZWF0ZSBUb2dldGhlcjwvaDI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cInNlY3Rpb24tZGVzY3JpcHRpb25cIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFJlYWR5IHRvIGJyaW5nIHlvdXIgaWRlYXMgdG8gbGlmZT8gTGV0J3MgZGlzY3VzcyB5b3VyIG5leHQgcHJvamVjdC5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9wPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJjb250YWN0LWdyaWRcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJjb250YWN0LWl0ZW0gZmFkZS1pbi12aWV3XCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9XCJjb250YWN0LWljb25cIj7inInvuI88L3NwYW4+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImNvbnRhY3QtbGFiZWxcIj5FbWFpbDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJjb250YWN0LXZhbHVlXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGEgaHJlZj1cIm1haWx0bzpyYXplc2gxNjExQGdtYWlsLmNvbVwiPnJhemVzaDE2MTFAZ21haWwuY29tPC9hPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiY29udGFjdC1pdGVtIGZhZGUtaW4tdmlld1wiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPVwiY29udGFjdC1pY29uXCI+8J+SvDwvc3Bhbj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiY29udGFjdC1sYWJlbFwiPkxpbmtlZEluPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImNvbnRhY3QtdmFsdWVcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8YSBocmVmPVwiaHR0cHM6Ly9saW5rZWRpbi5jb20vaW4vcmFqZXNoZGJtLWNvbnRlbnRcIiB0YXJnZXQ9XCJfYmxhbmtcIiByZWw9XCJub29wZW5lciBub3JlZmVycmVyXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJhamVzaGRibS1jb250ZW50XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9hPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiY29udGFjdC1pdGVtIGZhZGUtaW4tdmlld1wiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPVwiY29udGFjdC1pY29uXCI+8J+MjTwvc3Bhbj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiY29udGFjdC1sYWJlbFwiPkxvY2F0aW9uPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImNvbnRhY3QtdmFsdWVcIj5JbmRpYSAoR2xvYmFsKTwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cblxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiY29udGFjdC1jdGEtY2VudGVyIGZhZGUtaW4tdmlld1wiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8YSBocmVmPVwibWFpbHRvOnJhemVzaDE2MTFAZ21haWwuY29tXCIgY2xhc3NOYW1lPVwiYnRuIGJ0bi1saWdodFwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgU3RhcnQgWW91ciBQcm9qZWN0IOKGklxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2E+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgPC9zZWN0aW9uPlxuXG4gICAgICAgICAgICAgICAgICAgIDxmb290ZXI+XG4gICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImNvbnRhaW5lclwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiZm9vdGVyLWJyYW5kIHNlcmlmLWRpc3BsYXlcIj5SYWplc2ggRGViYmFybWE8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9XCJmb290ZXItdGFnbGluZVwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBcIklmIHlvdSBtYWRlIGl0IHRoaXMgZmFyLCB0aGFuayB5b3UuIEl0IG1lYW5zIG15IHdyaXRpbmcga2VwdCB5b3UgY29tcGFueS5cIlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvcD5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImZvb3Rlci1kaXZpZGVyXCI+PC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPVwiZm9vdGVyLWNvcHlyaWdodFwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDCqSB7bmV3IERhdGUoKS5nZXRGdWxsWWVhcigpfSBSYWplc2ggRGViYmFybWEuIEFsbCByaWdodHMgcmVzZXJ2ZWQuIOKAoiBBdXRob3Igb2YgXCJUaGUgTGluZSBCZXR3ZWVuIFVzXCJcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L3A+XG4gICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgPC9mb290ZXI+XG4gICAgICAgICAgICAgICAgPC8+XG4gICAgICAgICAgICApO1xuICAgICAgICB9O1xuXG4gICAgICAgIFJlYWN0RE9NLnJlbmRlcig8UG9ydGZvbGlvIC8+LCBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgncm9vdCcpKTtcbiAgICAiXSwibWFwcGluZ3MiOiI7Ozs7Ozs7O0FBQ1EsSUFBQUEsTUFBQSxHQUFnQ0MsS0FBSztFQUE3QkMsUUFBUSxHQUFBRixNQUFBLENBQVJFLFFBQVE7RUFBRUMsU0FBUyxHQUFBSCxNQUFBLENBQVRHLFNBQVM7QUFFM0IsSUFBTUMsU0FBUyxHQUFHLFNBQVpBLFNBQVNBLENBQUEsRUFBUztFQUNwQixJQUFBQyxTQUFBLEdBQWdDSCxRQUFRLENBQUMsS0FBSyxDQUFDO0lBQUFJLFVBQUEsR0FBQUMsY0FBQSxDQUFBRixTQUFBO0lBQXhDRyxRQUFRLEdBQUFGLFVBQUE7SUFBRUcsV0FBVyxHQUFBSCxVQUFBO0VBQzVCLElBQUFJLFVBQUEsR0FBd0NSLFFBQVEsQ0FBQyxLQUFLLENBQUM7SUFBQVMsVUFBQSxHQUFBSixjQUFBLENBQUFHLFVBQUE7SUFBaERFLFlBQVksR0FBQUQsVUFBQTtJQUFFRSxlQUFlLEdBQUFGLFVBQUE7RUFFcENSLFNBQVMsQ0FBQyxZQUFNO0lBQ1osSUFBTVcsWUFBWSxHQUFHLFNBQWZBLFlBQVlBLENBQUEsRUFBUztNQUN2QkwsV0FBVyxDQUFDTSxNQUFNLENBQUNDLE9BQU8sR0FBRyxFQUFFLENBQUM7TUFFaEMsSUFBTUMsUUFBUSxHQUFHQyxRQUFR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</script></head>
+<body>
+    <div id="root"><nav class="scrolled"><div class="container"><div class="nav-brand"><div class="nav-logo">RD</div><div class="nav-name">Rajesh Debbarma</div></div><ul class="nav-links"><li><a>Home</a></li><li><a>Expertise</a></li><li><a>Portfolio</a></li><li><a>Process</a></li><li><a class="nav-cta">Get In Touch</a></li></ul></div></nav><section id="home" class="hero"><div class="container"><div class="hero-grid"><div class="hero-content"><div class="hero-eyebrow">Master Writer &amp; Content Strategist</div><h1 class="serif-display">Crafting <span class="accent">Stories</span><br>That Matter.</h1><p class="hero-subtitle">Specializing in Books • Scripts • Social Media Content</p><p class="hero-description">With over a decade of experience, I transform ideas into compelling narratives that captivate audiences, build brands, and drive measurable results across multiple platforms.</p><div class="hero-stats"><div class="stat-item"><div class="stat-number">20+</div><div class="stat-label">Books Written</div></div><div class="stat-item"><div class="stat-number">200+</div><div class="stat-label">Content Pieces</div></div><div class="stat-item"><div class="stat-number">10+</div><div class="stat-label">Years Experience</div></div></div><div class="hero-actions"><a class="btn btn-primary">View Portfolio →</a><a class="btn btn-secondary">Start a Project</a></div></div><div class="hero-visual"><div class="hero-card"><div class="card-icon">✍️</div><p class="card-quote serif-elegant">"Every word matters. Every story deserves to be told with clarity, purpose, and impact."</p><p class="card-author">— Rajesh Debbarma</p></div><div class="floating-element floating-top"><span class="floating-icon">📖</span>Author: "The Line Between Us"</div><div class="floating-element floating-bottom"><span class="floating-icon">🌍</span>Based in India • Working Globally</div></div></div></div></section><section id="expertise"><div class="container"><div class="section-header fade-in-view visible"><div class="section-eyebrow">What I Do Best</div><h2 class="section-title serif-display">Three Core Specializations</h2><p class="section-description">I focus on three powerful mediums that help businesses and individuals share their stories, establish authority, and connect with audiences.</p></div><div class="expertise-grid"><div class="expertise-card fade-in-view visible"><div class="expertise-icon-wrapper">📚</div><h3 class="expertise-title serif-elegant">Books</h3><p class="expertise-desc">From business leadership guides to personal development narratives, I create published works that establish authority and leave lasting impact.</p><div class="expertise-metric"><div class="metric-number">20+</div><div class="metric-label">Books Written</div></div></div><div class="expertise-card fade-in-view visible"><div class="expertise-icon-wrapper">🎬</div><h3 class="expertise-title serif-elegant">Scripts</h3><p class="expertise-desc">Engaging video scripts for YouTube, educational content, VSLs, and courses that captivate audiences and drive action.</p><div class="expertise-metric"><div class="metric-number">50+</div><div class="metric-label">Scripts Delivered</div></div></div><div class="expertise-card fade-in-view visible"><div class="expertise-icon-wrapper">📱</div><h3 class="expertise-title serif-elegant">Social Media</h3><p class="expertise-desc">Strategic LinkedIn content, multi-platform campaigns, and content calendars that build brands and engage communities.</p><div class="expertise-metric"><div class="metric-number">150+</div><div class="metric-label">Content Pieces</div></div></div></div></div></section><section id="work"><div class="container"><div class="section-header fade-in-view visible"><div class="section-eyebrow">Featured Work</div><h2 class="section-title serif-display">Portfolio Showcase</h2><p class="section-description">Real projects. Real results. Explore examples of my work across different formats.</p></div><div class="portfolio-filters"><button class="filter-btn active">All Work</button><button class="filter-btn ">📚 Books</button><button class="filter-btn ">🎬 Scripts</button><button class="filter-btn ">📱 Social Media</button></div><div class="portfolio-grid"><div class="portfolio-item fade-in-view visible"><div class="portfolio-image"><span class="portfolio-icon">📚</span></div><div class="portfolio-content"><span class="portfolio-category">books</span><h3 class="portfolio-title">Business Leadership Guide</h3><p class="portfolio-desc">Comprehensive leadership book for executives covering strategic frameworks, team dynamics, and organizational transformation methodologies.</p><div class="portfolio-meta"><div class="meta-item"><div class="meta-value">75,000</div><div class="meta-label">Words</div></div><div class="meta-item"><div class="meta-value">6 Months</div><div class="meta-label">Timeline</div></div></div></div></div><div class="portfolio-item fade-in-view visible"><div class="portfolio-image"><span class="portfolio-icon">📖</span></div><div class="portfolio-content"><span class="portfolio-category">books</span><h3 class="portfolio-title">Personal Growth Manual</h3><p class="portfolio-desc">Transformative self-help guide focusing on habit formation, mindset development, and actionable strategies for sustained personal growth.</p><div class="portfolio-meta"><div class="meta-item"><div class="meta-value">60,000</div><div class="meta-label">Words</div></div><div class="meta-item"><div class="meta-value">4 Months</div><div class="meta-label">Timeline</div></div></div></div></div><div class="portfolio-item fade-in-view visible"><div class="portfolio-image"><span class="portfolio-icon">🎬</span></div><div class="portfolio-content"><span class="portfolio-category">scripts</span><h3 class="portfolio-title">Educational YouTube Series</h3><p class="portfolio-desc">Complete series of 15 structured educational scripts for business channel, covering entrepreneurship fundamentals and growth strategies.</p><div class="portfolio-meta"><div class="meta-item"><div class="meta-value">15 Scripts</div><div class="meta-label">Delivered</div></div><div class="meta-item"><div class="meta-value">10-12 min</div><div class="meta-label">Each Video</div></div></div></div></div><div class="portfolio-item fade-in-view visible"><div class="portfolio-image"><span class="portfolio-icon">📺</span></div><div class="portfolio-content"><span class="portfolio-category">scripts</span><h3 class="portfolio-title">Video Sales Letter</h3><p class="portfolio-desc">High-converting VSL script for premium course launch, strategically structured to engage viewers and drive conversions.</p><div class="portfolio-meta"><div class="meta-item"><div class="meta-value">25 Minutes</div><div class="meta-label">Duration</div></div><div class="meta-item"><div class="meta-value">High ROI</div><div class="meta-label">Performance</div></div></div></div></div><div class="portfolio-item fade-in-view visible"><div class="portfolio-image"><span class="portfolio-icon">💼</span></div><div class="portfolio-content"><span class="portfolio-category">social</span><h3 class="portfolio-title">LinkedIn Strategy System</h3><p class="portfolio-desc">Comprehensive 90-day LinkedIn content calendar including daily posts, weekly carousels, and monthly long-form articles for thought leadership.</p><div class="portfolio-meta"><div class="meta-item"><div class="meta-value">90+ Posts</div><div class="meta-label">Created</div></div><div class="meta-item"><div class="meta-value">12 Articles</div><div class="meta-label">Published</div></div></div></div></div><div class="portfolio-item fade-in-view visible"><div class="portfolio-image"><span class="portfolio-icon">📱</span></div><div class="portfolio-content"><span class="portfolio-category">social</span><h3 class="portfolio-title">Multi-Platform Campaign</h3><p class="portfolio-desc">Integrated social media campaign for product launch spanning LinkedIn, Instagram, and Twitter with cohesive messaging.</p><div class="portfolio-meta"><div class="meta-item"><div class="meta-value">60+ Pieces</div><div class="meta-label">Content</div></div><div class="meta-item"><div class="meta-value">3 Platforms</div><div class="meta-label">Coverage</div></div></div></div></div></div></div></section><section id="process"><div class="container"><div class="section-header fade-in-view visible"><div class="section-eyebrow">How I Work</div><h2 class="section-title serif-display">My Creative Process</h2><p class="section-description">A proven, systematic approach to creating content that delivers exceptional results.</p></div><div class="process-container"><div class="process-item fade-in-view visible"><div class="process-number-wrapper"><div class="process-number serif-display">1</div></div><div class="process-content"><h3 class="process-title">Discovery &amp; Strategy</h3><p class="process-description">Deep dive into your goals, audience, and message. We align on objectives, tone, and deliverables to ensure the content serves your strategic vision and business objectives.</p></div></div><div class="process-item fade-in-view visible"><div class="process-number-wrapper"><div class="process-number serif-display">2</div></div><div class="process-content"><h3 class="process-title">Research &amp; Planning</h3><p class="process-description">Comprehensive research into your industry, competitors, and target audience. Creating detailed outlines, frameworks, and content strategies that establish a solid foundation.</p></div></div><div class="process-item fade-in-view visible"><div class="process-number-wrapper"><div class="process-number serif-display">3</div></div><div class="process-content"><h3 class="process-title">Creation &amp; Writing</h3><p class="process-description">Crafting compelling content with meticulous attention to voice, clarity, and engagement. Regular check-ins and progress updates ensure we stay perfectly aligned throughout the creative process.</p></div></div><div class="process-item fade-in-view visible"><div class="process-number-wrapper"><div class="process-number serif-display">4</div></div><div class="process-content"><h3 class="process-title">Review &amp; Refinement</h3><p class="process-description">Collaborative feedback loops to polish and perfect every detail. Multiple revision rounds ensure the final product not only meets but exceeds your expectations and achieves your goals.</p></div></div></div></div></section><section id="testimonials"><div class="container"><div class="section-header fade-in-view visible"><div class="section-eyebrow">Client Feedback</div><h2 class="section-title serif-display">What Clients Say</h2><p class="section-description">Trusted by business leaders, creators, and entrepreneurs worldwide.</p></div><div class="testimonials-container"><div class="testimonial-item fade-in-view visible"><p class="testimonial-text">Working with Rajesh was transformative. He captured our vision perfectly and delivered a manuscript that exceeded all expectations. Professional, reliable, and incredibly talented.</p><p class="testimonial-author">— Business Leader</p></div><div class="testimonial-item fade-in-view visible"><p class="testimonial-text">The scripts created for our YouTube channel were game-changers. Engagement went up significantly, watch time increased, and our audience kept asking for more. Worth every penny.</p><p class="testimonial-author">— Content Creator</p></div><div class="testimonial-item fade-in-view visible"><p class="testimonial-text">Our LinkedIn presence completely transformed. Consistent, strategic content that actually resonates with our target audience. The results speak for themselves.</p><p class="testimonial-author">— Marketing Director</p></div></div></div></section><section id="contact"><div class="container"><div class="section-header fade-in-view visible"><div class="section-eyebrow">Get In Touch</div><h2 class="section-title serif-display">Let's Create Together</h2><p class="section-description">Ready to bring your ideas to life? Let's discuss your next project.</p></div><div class="contact-grid"><div class="contact-item fade-in-view"><span class="contact-icon">✉️</span><div class="contact-label">Email</div><div class="contact-value"><a href="mailto:razesh1611@gmail.com">razesh1611@gmail.com</a></div></div><div class="contact-item fade-in-view"><span class="contact-icon">💼</span><div class="contact-label">LinkedIn</div><div class="contact-value"><a href="https://linkedin.com/in/rajeshdbm-content" target="_blank" rel="noopener noreferrer">rajeshdbm-content</a></div></div><div class="contact-item fade-in-view"><span class="contact-icon">🌍</span><div class="contact-label">Location</div><div class="contact-value">India (Global)</div></div></div><div class="contact-cta-center fade-in-view"><a href="mailto:razesh1611@gmail.com" class="btn btn-light">Start Your Project →</a></div></div></section><footer><div class="container"><div class="footer-brand serif-display">Rajesh Debbarma</div><p class="footer-tagline">"If you made it this far, thank you. It means my writing kept you company."</p><div class="footer-divider"></div><p class="footer-copyright">© 2025 Rajesh Debbarma. All rights reserved. • Author of "The Line Between Us"</p></div></footer></div>
+
+    <script type="text/babel">
+        const { useState, useEffect } = React;
+
+        const Portfolio = () => {
+            const [scrolled, setScrolled] = useState(false);
+            const [activeFilter, setActiveFilter] = useState('all');
+
+            useEffect(() => {
+                const handleScroll = () => {
+                    setScrolled(window.scrollY > 50);
+                    
+                    const elements = document.querySelectorAll('.fade-in-view');
+                    elements.forEach(el => {
+                        const rect = el.getBoundingClientRect();
+                        if (rect.top < window.innerHeight - 100) {
+                            el.classList.add('visible');
+                        }
+                    });
+                };
+
+                window.addEventListener('scroll', handleScroll);
+                handleScroll();
+                return () => window.removeEventListener('scroll', handleScroll);
+            }, []);
+
+            const scrollTo = (id) => {
+                document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+            };
+
+            const portfolioItems = [
+                {
+                    category: 'books',
+                    icon: '📚',
+                    title: 'Business Leadership Guide',
+                    description: 'Comprehensive leadership book for executives covering strategic frameworks, team dynamics, and organizational transformation methodologies.',
+                    meta: [
+                        { value: '75,000', label: 'Words' },
+                        { value: '6 Months', label: 'Timeline' }
+                    ]
+                },
+                {
+                    category: 'books',
+                    icon: '📖',
+                    title: 'Personal Growth Manual',
+                    description: 'Transformative self-help guide focusing on habit formation, mindset development, and actionable strategies for sustained personal growth.',
+                    meta: [
+                        { value: '60,000', label: 'Words' },
+                        { value: '4 Months', label: 'Timeline' }
+                    ]
+                },
+                {
+                    category: 'scripts',
+                    icon: '🎬',
+                    title: 'Educational YouTube Series',
+                    description: 'Complete series of 15 structured educational scripts for business channel, covering entrepreneurship fundamentals and growth strategies.',
+                    meta: [
+                        { value: '15 Scripts', label: 'Delivered' },
+                        { value: '10-12 min', label: 'Each Video' }
+                    ]
+                },
+                {
+                    category: 'scripts',
+                    icon: '📺',
+                    title: 'Video Sales Letter',
+                    description: 'High-converting VSL script for premium course launch, strategically structured to engage viewers and drive conversions.',
+                    meta: [
+                        { value: '25 Minutes', label: 'Duration' },
+                        { value: 'High ROI', label: 'Performance' }
+                    ]
+                },
+                {
+                    category: 'social',
+                    icon: '💼',
+                    title: 'LinkedIn Strategy System',
+                    description: 'Comprehensive 90-day LinkedIn content calendar including daily posts, weekly carousels, and monthly long-form articles for thought leadership.',
+                    meta: [
+                        { value: '90+ Posts', label: 'Created' },
+                        { value: '12 Articles', label: 'Published' }
+                    ]
+                },
+                {
+                    category: 'social',
+                    icon: '📱',
+                    title: 'Multi-Platform Campaign',
+                    description: 'Integrated social media campaign for product launch spanning LinkedIn, Instagram, and Twitter with cohesive messaging.',
+                    meta: [
+                        { value: '60+ Pieces', label: 'Content' },
+                        { value: '3 Platforms', label: 'Coverage' }
+                    ]
+                }
+            ];
+
+            const filteredItems = activeFilter === 'all' 
+                ? portfolioItems 
+                : portfolioItems.filter(item => item.category === activeFilter);
+
+            return (
+                <>
+                    <nav className={scrolled ? 'scrolled' : ''}>
+                        <div className="container">
+                            <div className="nav-brand">
+                                <div className="nav-logo" onClick={() => scrollTo('home')}>RD</div>
+                                <div className="nav-name">Rajesh Debbarma</div>
+                            </div>
+                            <ul className="nav-links">
+                                <li><a onClick={() => scrollTo('home')}>Home</a></li>
+                                <li><a onClick={() => scrollTo('expertise')}>Expertise</a></li>
+                                <li><a onClick={() => scrollTo('work')}>Portfolio</a></li>
+                                <li><a onClick={() => scrollTo('process')}>Process</a></li>
+                                <li><a onClick={() => scrollTo('contact')} className="nav-cta">Get In Touch</a></li>
+                            </ul>
+                        </div>
+                    </nav>
+
+                    <section id="home" className="hero">
+                        <div className="container">
+                            <div className="hero-grid">
+                                <div className="hero-content">
+                                    <div className="hero-eyebrow">Master Writer & Content Strategist</div>
+                                    <h1 className="serif-display">
+                                        Crafting <span className="accent">Stories</span><br/>
+                                        That Matter.
+                                    </h1>
+                                    <p className="hero-subtitle">
+                                        Specializing in Books • Scripts • Social Media Content
+                                    </p>
+                                    <p className="hero-description">
+                                        With over a decade of experience, I transform ideas into compelling narratives 
+                                        that captivate audiences, build brands, and drive measurable results across multiple platforms.
+                                    </p>
+
+                                    <div className="hero-stats">
+                                        <div className="stat-item">
+                                            <div className="stat-number">20+</div>
+                                            <div className="stat-label">Books Written</div>
+                                        </div>
+                                        <div className="stat-item">
+                                            <div className="stat-number">200+</div>
+                                            <div className="stat-label">Content Pieces</div>
+                                        </div>
+                                        <div className="stat-item">
+                                            <div className="stat-number">10+</div>
+                                            <div className="stat-label">Years Experience</div>
+                                        </div>
+                                    </div>
+
+                                    <div className="hero-actions">
+                                        <a onClick={() => scrollTo('work')} className="btn btn-primary">
+                                            View Portfolio →
+                                        </a>
+                                        <a onClick={() => scrollTo('contact')} className="btn btn-secondary">
+                                            Start a Project
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div className="hero-visual">
+                                    <div className="hero-card">
+                                        <div className="card-icon">✍️</div>
+                                        <p className="card-quote serif-elegant">
+                                            "Every word matters. Every story deserves to be told with clarity, 
+                                            purpose, and impact."
+                                        </p>
+                                        <p className="card-author">— Rajesh Debbarma</p>
+                                    </div>
+                                    <div className="floating-element floating-top">
+                                        <span className="floating-icon">📖</span>
+                                        Author: "The Line Between Us"
+                                    </div>
+                                    <div className="floating-element floating-bottom">
+                                        <span className="floating-icon">🌍</span>
+                                        Based in India • Working Globally
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section id="expertise">
+                        <div className="container">
+                            <div className="section-header fade-in-view">
+                                <div className="section-eyebrow">What I Do Best</div>
+                                <h2 className="section-title serif-display">Three Core Specializations</h2>
+                                <p className="section-description">
+                                    I focus on three powerful mediums that help businesses and individuals 
+                                    share their stories, establish authority, and connect with audiences.
+                                </p>
+                            </div>
+
+                            <div className="expertise-grid">
+                                <div className="expertise-card fade-in-view">
+                                    <div className="expertise-icon-wrapper">📚</div>
+                                    <h3 className="expertise-title serif-elegant">Books</h3>
+                                    <p className="expertise-desc">
+                                        From business leadership guides to personal development narratives, 
+                                        I create published works that establish authority and leave lasting impact.
+                                    </p>
+                                    <div className="expertise-metric">
+                                        <div className="metric-number">20+</div>
+                                        <div className="metric-label">Books Written</div>
+                                    </div>
+                                </div>
+
+                                <div className="expertise-card fade-in-view">
+                                    <div className="expertise-icon-wrapper">🎬</div>
+                                    <h3 className="expertise-title serif-elegant">Scripts</h3>
+                                    <p className="expertise-desc">
+                                        Engaging video scripts for YouTube, educational content, VSLs, and courses 
+                                        that captivate audiences and drive action.
+                                    </p>
+                                    <div className="expertise-metric">
+                                        <div className="metric-number">50+</div>
+                                        <div className="metric-label">Scripts Delivered</div>
+                                    </div>
+                                </div>
+
+                                <div className="expertise-card fade-in-view">
+                                    <div className="expertise-icon-wrapper">📱</div>
+                                    <h3 className="expertise-title serif-elegant">Social Media</h3>
+                                    <p className="expertise-desc">
+                                        Strategic LinkedIn content, multi-platform campaigns, and content calendars 
+                                        that build brands and engage communities.
+                                    </p>
+                                    <div className="expertise-metric">
+                                        <div className="metric-number">150+</div>
+                                        <div className="metric-label">Content Pieces</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section id="work">
+                        <div className="container">
+                            <div className="section-header fade-in-view">
+                                <div className="section-eyebrow">Featured Work</div>
+                                <h2 className="section-title serif-display">Portfolio Showcase</h2>
+                                <p className="section-description">
+                                    Real projects. Real results. Explore examples of my work across different formats.
+                                </p>
+                            </div>
+
+                            <div className="portfolio-filters">
+                                <button 
+                                    className={`filter-btn ${activeFilter === 'all' ? 'active' : ''}`}
+                                    onClick={() => setActiveFilter('all')}
+                                >
+                                    All Work
+                                </button>
+                                <button 
+                                    className={`filter-btn ${activeFilter === 'books' ? 'active' : ''}`}
+                                    onClick={() => setActiveFilter('books')}
+                                >
+                                    📚 Books
+                                </button>
+                                <button 
+                                    className={`filter-btn ${activeFilter === 'scripts' ? 'active' : ''}`}
+                                    onClick={() => setActiveFilter('scripts')}
+                                >
+                                    🎬 Scripts
+                                </button>
+                                <button 
+                                    className={`filter-btn ${activeFilter === 'social' ? 'active' : ''}`}
+                                    onClick={() => setActiveFilter('social')}
+                                >
+                                    📱 Social Media
+                                </button>
+                            </div>
+
+                            <div className="portfolio-grid">
+                                {filteredItems.map((item, index) => (
+                                    <div key={index} className="portfolio-item fade-in-view">
+                                        <div className="portfolio-image">
+                                            <span className="portfolio-icon">{item.icon}</span>
+                                        </div>
+                                        <div className="portfolio-content">
+                                            <span className="portfolio-category">{item.category}</span>
+                                            <h3 className="portfolio-title">{item.title}</h3>
+                                            <p className="portfolio-desc">{item.description}</p>
+                                            <div className="portfolio-meta">
+                                                {item.meta.map((meta, i) => (
+                                                    <div key={i} className="meta-item">
+                                                        <div className="meta-value">{meta.value}</div>
+                                                        <div className="meta-label">{meta.label}</div>
+                                                    </div>
+                                                ))}
+                                            </div>
+                                        </div>
+                                    </div>
+                                ))}
+                            </div>
+                        </div>
+                    </section>
+
+                    <section id="process">
+                        <div className="container">
+                            <div className="section-header fade-in-view">
+                                <div className="section-eyebrow">How I Work</div>
+                                <h2 className="section-title serif-display">My Creative Process</h2>
+                                <p className="section-description">
+                                    A proven, systematic approach to creating content that delivers exceptional results.
+                                </p>
+                            </div>
+
+                            <div className="process-container">
+                                <div className="process-item fade-in-view">
+                                    <div className="process-number-wrapper">
+                                        <div className="process-number serif-display">1</div>
+                                    </div>
+                                    <div className="process-content">
+                                        <h3 className="process-title">Discovery & Strategy</h3>
+                                        <p className="process-description">
+                                            Deep dive into your goals, audience, and message. We align on objectives, 
+                                            tone, and deliverables to ensure the content serves your strategic vision 
+                                            and business objectives.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div className="process-item fade-in-view">
+                                    <div className="process-number-wrapper">
+                                        <div className="process-number serif-display">2</div>
+                                    </div>
+                                    <div className="process-content">
+                                        <h3 className="process-title">Research & Planning</h3>
+                                        <p className="process-description">
+                                            Comprehensive research into your industry, competitors, and target audience. 
+                                            Creating detailed outlines, frameworks, and content strategies that establish 
+                                            a solid foundation.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div className="process-item fade-in-view">
+                                    <div className="process-number-wrapper">
+                                        <div className="process-number serif-display">3</div>
+                                    </div>
+                                    <div className="process-content">
+                                        <h3 className="process-title">Creation & Writing</h3>
+                                        <p className="process-description">
+                                            Crafting compelling content with meticulous attention to voice, clarity, and 
+                                            engagement. Regular check-ins and progress updates ensure we stay perfectly 
+                                            aligned throughout the creative process.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div className="process-item fade-in-view">
+                                    <div className="process-number-wrapper">
+                                        <div className="process-number serif-display">4</div>
+                                    </div>
+                                    <div className="process-content">
+                                        <h3 className="process-title">Review & Refinement</h3>
+                                        <p className="process-description">
+                                            Collaborative feedback loops to polish and perfect every detail. Multiple 
+                                            revision rounds ensure the final product not only meets but exceeds your 
+                                            expectations and achieves your goals.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section id="testimonials">
+                        <div className="container">
+                            <div className="section-header fade-in-view">
+                                <div className="section-eyebrow">Client Feedback</div>
+                                <h2 className="section-title serif-display">What Clients Say</h2>
+                                <p className="section-description">
+                                    Trusted by business leaders, creators, and entrepreneurs worldwide.
+                                </p>
+                            </div>
+
+                            <div className="testimonials-container">
+                                <div className="testimonial-item fade-in-view">
+                                    <p className="testimonial-text">
+                                        Working with Rajesh was transformative. He captured our vision perfectly 
+                                        and delivered a manuscript that exceeded all expectations. Professional, 
+                                        reliable, and incredibly talented.
+                                    </p>
+                                    <p className="testimonial-author">— Business Leader</p>
+                                </div>
+
+                                <div className="testimonial-item fade-in-view">
+                                    <p className="testimonial-text">
+                                        The scripts created for our YouTube channel were game-changers. Engagement 
+                                        went up significantly, watch time increased, and our audience kept asking 
+                                        for more. Worth every penny.
+                                    </p>
+                                    <p className="testimonial-author">— Content Creator</p>
+                                </div>
+
+                                <div className="testimonial-item fade-in-view">
+                                    <p className="testimonial-text">
+                                        Our LinkedIn presence completely transformed. Consistent, strategic content 
+                                        that actually resonates with our target audience. The results speak for themselves.
+                                    </p>
+                                    <p className="testimonial-author">— Marketing Director</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section id="contact">
+                        <div className="container">
+                            <div className="section-header fade-in-view">
+                                <div className="section-eyebrow">Get In Touch</div>
+                                <h2 className="section-title serif-display">Let's Create Together</h2>
+                                <p className="section-description">
+                                    Ready to bring your ideas to life? Let's discuss your next project.
+                                </p>
+                            </div>
+
+                            <div className="contact-grid">
+                                <div className="contact-item fade-in-view">
+                                    <span className="contact-icon">✉️</span>
+                                    <div className="contact-label">Email</div>
+                                    <div className="contact-value">
+                                        <a href="mailto:razesh1611@gmail.com">razesh1611@gmail.com</a>
+                                    </div>
+                                </div>
+
+                                <div className="contact-item fade-in-view">
+                                    <span className="contact-icon">💼</span>
+                                    <div className="contact-label">LinkedIn</div>
+                                    <div className="contact-value">
+                                        <a href="https://linkedin.com/in/rajeshdbm-content" target="_blank" rel="noopener noreferrer">
+                                            rajeshdbm-content
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div className="contact-item fade-in-view">
+                                    <span className="contact-icon">🌍</span>
+                                    <div className="contact-label">Location</div>
+                                    <div className="contact-value">India (Global)</div>
+                                </div>
+                            </div>
+
+                            <div className="contact-cta-center fade-in-view">
+                                <a href="mailto:razesh1611@gmail.com" className="btn btn-light">
+                                    Start Your Project →
+                                </a>
+                            </div>
+                        </div>
+                    </section>
+
+                    <footer>
+                        <div className="container">
+                            <div className="footer-brand serif-display">Rajesh Debbarma</div>
+                            <p className="footer-tagline">
+                                "If you made it this far, thank you. It means my writing kept you company."
+                            </p>
+                            <div className="footer-divider"></div>
+                            <p className="footer-copyright">
+                                © {new Date().getFullYear()} Rajesh Debbarma. All rights reserved. • Author of "The Line Between Us"
+                            </p>
+                        </div>
+                    </footer>
+                </>
+            );
+        };
+
+        ReactDOM.render(<Portfolio />, document.getElementById('root'));
+    </script>
+
+
+</body></html>
